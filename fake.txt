@@ -1,0 +1,1246 @@
+Country,Street,City/Town,State/Province/Region,Zip/Postal Code,Full Name,Gender,Birthday
+Albania,Rruga Durresit 10,Tirana,Tirana,1001,Arben Hoxha,Male,1985-04-12
+Albania,Bulevardi Zogu I 5,Durres,Durres,2001,Teuta Prifti,Female,1992-07-22
+Albania,Rruga Egnatia 22,Elbasan,Elbasan,3001,Ilir Beqiri,Male,1978-11-05
+Albania,Sheshi Flamurit 8,Vlore,Vlore,9401,Besa Leka,Female,1995-01-30
+Albania,Rruga Rinia 15,Korce,Korce,7001,Agron Shehu,Male,1988-09-14
+Albania,Rruga e Kalasë 3,Shkoder,Shkoder,4001,Luljeta Kola,Female,2000-05-18
+Albania,Rruga Demokracia 12,Fier,Fier,9301,Gezim Rama,Male,1991-12-03
+Albania,Bulevardi Republika 7,Berat,Berat,5001,Mira Duka,Female,1983-06-25
+Albania,Rruga Skenderbeu 9,Lushnje,Fier,9001,Artan Hysi,Male,1998-08-10
+Albania,Rruga e Kavajes 4,Kavaje,Tirana,2501,Vera Koçi,Female,1975-04-20
+Albania,Rruga Deshmoret 11,Gjirokaster,Gjirokaster,6001,Sokol Basha,Male,1989-02-15
+Albania,Rruga Onufri 6,Kruje,Durres,1501,Diana Meta,Female,1993-10-28
+Albania,Rruga e Detit 2,Sarande,Vlore,9701,Edi Ruçi,Male,1980-01-07
+Albania,Rruga Stadiumi 14,Kukes,Kukes,8501,Valbona Aliaj,Female,1996-11-12
+Albania,Rruga Agimi 1,Lezhe,Lezhe,4501,Kastriot Marku,Male,1982-05-30
+Angola,Rua Rainha Ginga 12,Luanda,Luanda,1000,Jose Eduardo,Male,1980-03-15
+Angola,Avenida Comandante Gika 5,Luanda,Luanda,1000,Maria Antonio,Female,1991-08-20
+Angola,Rua do Comercio 22,Benguela,Benguela,2200,Joao Manuel,Male,1975-11-05
+Angola,Estrada de Catumbela 8,Lobito,Benguela,2200,Ana Costa,Female,1988-02-10
+Angola,Rua da Missao 15,Huambo,Huambo,3300,Paulo Kassoma,Male,1995-06-28
+Angola,Avenida 5 de Outubro 3,Lubango,Huila,2700,Isabel dos Santos,Female,1983-09-15
+Angola,Rua Direita 10,Malanje,Malanje,4400,Antonio Silva,Male,1990-01-22
+Angola,Bairro Azul 7,Cabinda,Cabinda,5500,Fatima Pedro,Female,1986-04-18
+Angola,Rua 11 de Novembro 2,Namibe,Namibe,2710,Carlos Cruz,Male,1979-12-05
+Angola,Rua do Aeroporto 9,Soyo,Zaire,1200,Teresa Gomes,Female,1993-07-30
+Angola,Avenida 4 de Fevereiro 4,Luanda,Luanda,1000,Pedro Neto,Male,1982-03-12
+Angola,Rua da Independencia 11,Kuito,Bie,3310,Luisa Panzo,Female,1997-10-05
+Angola,Largo da Liberdade 6,Uige,Uige,6600,Manuel Tati,Male,1981-11-25
+Angola,Rua Sagrada Esperanca 14,Sumbe,Cuanza Sul,2500,Suzana Dala,Female,1989-05-14
+Angola,Bairro Popular 1,Menongue,Cuando Cubango,7700,Fernando Dias,Male,1992-09-01
+Australia,George Street 100,Sydney,New South Wales,2000,James Smith,Male,1985-05-12
+Australia,Collins Street 55,Melbourne,Victoria,3000,Olivia Jones,Female,1992-09-22
+Australia,Queen Street 22,Brisbane,Queensland,4000,William Brown,Male,1978-11-08
+Australia,St Georges Terrace 15,Perth,Western Australia,6000,Charlotte Wilson,Female,1995-01-30
+Australia,North Terrace 8,Adelaide,South Australia,5000,Thomas Taylor,Male,1988-03-14
+Australia,London Circuit 3,Canberra,ACT,2601,Mia Evans,Female,1983-07-25
+Australia,Macquarie Street 12,Hobart,Tasmania,7000,Jack Robinson,Male,1990-12-10
+Australia,Smith Street 7,Darwin,Northern Territory,0800,Ava Thompson,Female,1986-04-18
+Australia,Pitt Street 45,Sydney,New South Wales,2000,Oliver White,Male,1979-02-05
+Australia,Bourke Street 30,Melbourne,Victoria,3000,Isla Martin,Female,1993-08-22
+Australia,Cavill Avenue 9,Gold Coast,Queensland,4217,Lucas Anderson,Male,1982-06-15
+Australia,King Street 5,Newcastle,New South Wales,2300,Grace Kelly,Female,1997-10-30
+Australia,Keira Street 11,Wollongong,New South Wales,2500,Ethan King,Male,1981-11-25
+Australia,Flinders Street 20,Townsville,Queensland,4810,Sophie Scott,Female,1989-05-01
+Australia,Ryrie Street 6,Geelong,Victoria,3220,Harry Green,Male,1991-09-12
+Bahrain,Government Avenue 10,Manama,Capital,306,Ahmed Al-Khalifa,Male,1982-04-15
+Bahrain,Exhibition Road 25,Manama,Capital,318,Fatima Ali,Female,1990-08-20
+Bahrain,Budaiya Highway 5,Budaiya,Northern,555,Mohamed Hasan,Male,1975-12-03
+Bahrain,Osama Bin Zaid Ave 22,Adliya,Capital,327,Zainab Hussain,Female,1988-02-25
+Bahrain,Shaikh Isa Avenue 15,Muharraq,Muharraq,202,Ali Salman,Male,1995-07-10
+Bahrain,Riffa Avenue 8,Riffa,Southern,905,Noor Abdullah,Female,1983-11-14
+Bahrain,Wali Al Ahd Hwy 33,Hamad Town,Northern,1210,Yusuf Ahmed,Male,1990-01-30
+Bahrain,Zaid Bin Ommirah 12,Zallaq,Southern,1056,Maryam Isa,Female,1986-06-05
+Bahrain,Ajwad Al Jabri Ave 4,Isa Town,Southern,812,Ibrahim Khalil,Male,1979-03-22
+Bahrain,Awal Avenue 9,Juffair,Capital,324,Layla Mohammed,Female,1993-08-18
+Bahrain,Saar Avenue 2,Saar,Northern,525,Khalid Omar,Male,1981-05-12
+Bahrain,Rayya Highway 55,Galali,Muharraq,254,Hessa Jassim,Female,1997-10-25
+Bahrain,Shaikh Duaij Ave 11,Gudaibiya,Capital,321,Hassan Radhi,Male,1984-09-08
+Bahrain,Arad Highway 3,Arad,Muharraq,243,Aisha Mahmood,Female,1992-12-15
+Bahrain,Sitra Highway 20,Sitra,Capital,606,Salman Fakhro,Male,1989-02-10
+Belgium,Rue de la Loi 10,Brussels,Brussels,1000,Jean Peeters,Male,1980-05-12
+Belgium,Meir 25,Antwerp,Antwerp,2000,Sophie Janssens,Female,1992-09-22
+Belgium,Veldstraat 5,Ghent,East Flanders,9000,Luc Maes,Male,1978-11-05
+Belgium,Place Saint-Lambert 22,Liege,Liege,4000,Marie Dubois,Female,1995-01-30
+Belgium,Steenstraat 15,Bruges,West Flanders,8000,Marc Jacobs,Male,1988-03-14
+Belgium,Rue de Fer 8,Namur,Namur,5000,Julie Mertens,Female,1983-07-25
+Belgium,Bondgenotenlaan 3,Leuven,Flemish Brabant,3000,Thomas Claes,Male,1990-12-10
+Belgium,Grand Place 12,Mons,Hainaut,7000,Nathalie Lambert,Female,1986-04-18
+Belgium,Bruul 7,Mechelen,Antwerp,2800,David Willems,Male,1979-02-05
+Belgium,Lippenslaan 45,Knokke-Heist,West Flanders,8300,Sarah Goossens,Female,1993-08-22
+Belgium,Rue Royale 30,Charleroi,Hainaut,6000,Philippe Martin,Male,1982-06-15
+Belgium,Kortrijksestraat 5,Kortrijk,West Flanders,8500,Elke De Smet,Female,1997-10-30
+Belgium,Grote Markt 11,Hasselt,Limburg,3500,Jan Van Damme,Male,1981-11-25
+Belgium,Rue de Bruxelles 20,Wavre,Walloon Brabant,1300,Anne Dumont,Female,1989-05-01
+Belgium,Stationstraat 6,Sint-Niklaas,East Flanders,9100,Peter Vermeulen,Male,1991-09-12
+Bhutan,Norzin Lam 10,Thimphu,Thimphu,11001,Karma Wangchuk,Male,1982-04-15
+Bhutan,Phendey Lam 25,Thimphu,Thimphu,11001,Pema Choden,Female,1990-08-20
+Bhutan,Paro Main Street 5,Paro,Paro,12001,Jigme Dorji,Male,1975-12-03
+Bhutan,Phuentsholing Road 22,Phuentsholing,Chukha,21101,Sonam Yangzom,Female,1988-02-25
+Bhutan,Bumthang Highway 15,Jakar,Bumthang,32001,Tenzin Gyeltshen,Male,1995-07-10
+Bhutan,Trongsa Dzong Road 8,Trongsa,Trongsa,31001,Dechen Wangmo,Female,1983-11-14
+Bhutan,Punakha Road 3,Punakha,Punakha,13001,Sangay Tenzin,Male,1990-01-30
+Bhutan,Samdrup Jongkhar Rd 12,Samdrup Jongkhar,S. Jongkhar,41001,Tshering Dema,Female,1986-06-05
+Bhutan,Mongar Main St 4,Mongar,Mongar,43001,Ugyen Tshering,Male,1979-03-22
+Bhutan,Gelephu Highway 9,Gelephu,Sarpang,31101,Kinzang Lhamo,Female,1993-08-18
+Bhutan,Haa Valley Road 2,Haa,Haa,15001,Dorji Wangdi,Male,1981-05-12
+Bhutan,Wangdue Phodrang Rd 55,Wangdue,Wangdue,14001,Chimi Drolma,Female,1997-10-25
+Bhutan,Trashigang Road 11,Trashigang,Trashigang,42001,Passang Tobgay,Male,1984-09-08
+Bhutan,Zhemgang Road 3,Zhemgang,Zhemgang,34001,Rinzin Wangmo,Female,1992-12-15
+Bhutan,Dagana Main St 20,Dagana,Dagana,23001,Lobzang Dorji,Male,1989-02-10
+Brazil,Avenida Paulista 1000,Sao Paulo,SP,01310-100,Joao Silva,Male,1980-03-12
+Brazil,Avenida Atlantica 250,Rio de Janeiro,RJ,22010-000,Maria Santos,Female,1992-07-22
+Brazil,Eixo Monumental 5,Brasilia,DF,70070-350,Jose Oliveira,Male,1978-11-05
+Brazil,Rua da Bahia 22,Belo Horizonte,MG,30160-010,Ana Pereira,Female,1995-01-30
+Brazil,Avenida Sete de Setembro 15,Salvador,BA,40060-000,Carlos Souza,Male,1988-09-14
+Brazil,Rua das Flores 8,Curitiba,PR,80020-000,Fernanda Lima,Female,1985-05-18
+Brazil,Avenida Borges de Medeiros 3,Porto Alegre,RS,90020-020,Paulo Rodrigues,Male,1991-12-03
+Brazil,Rua da Aurora 12,Recife,PE,50050-000,Juliana Costa,Female,1983-06-25
+Brazil,Avenida Beira Mar 7,Fortaleza,CE,60165-121,Marcos Alves,Male,1998-08-10
+Brazil,Avenida Eduardo Ribeiro 4,Manaus,AM,69010-001,Camila Ferreira,Female,1975-04-20
+Brazil,Rua Portugal 20,Belem,PA,66013-030,Lucas Martins,Male,1989-02-15
+Brazil,Avenida Goias 9,Goiania,GO,74005-010,Patricia Rocha,Female,1993-10-28
+Brazil,Rua do Imperador 2,Petropolis,RJ,25620-003,Rafael Gomes,Male,1980-01-07
+Brazil,Avenida Afonso Pena 14,Campo Grande,MS,79002-070,Bruna Ribeiro,Female,1996-11-12
+Brazil,Rua XV de Novembro 1,Florianopolis,SC,88015-000,Gustavo Dias,Male,1982-05-30
+Burundi,Boulevard de l'Independance 10,Bujumbura,Bujumbura Mairie,BP 100,Jean Nkurunziza,Male,1982-06-15
+Burundi,Avenue du Commerce 5,Gitega,Gitega,BP 200,Marie Nizigama,Female,1990-03-22
+Burundi,Chaussee du Peuple Murundi 22,Bujumbura,Bujumbura Mairie,BP 150,Pierre Buyoya,Male,1975-11-08
+Burundi,Avenue de la Victoire 15,Ngozi,Ngozi,BP 300,Francine Niyonsaba,Female,1988-09-14
+Burundi,Rue des Ecoles 8,Rumonge,Rumonge,BP 400,Eric Mbonimpa,Male,1995-01-30
+Burundi,Boulevard du 1er Novembre 3,Bujumbura,Bujumbura Mairie,BP 500,Alice Nzomukunda,Female,1980-05-19
+Burundi,Route de Kayanza 12,Kayanza,Kayanza,BP 250,Pascal Nyabenda,Male,1992-08-02
+Burundi,Avenue des Fleurs 7,Muyinga,Muyinga,BP 350,Lydia Nsekera,Female,1985-12-11
+Burundi,Rue du Marche 4,Makamba,Makamba,BP 450,Gabriel Ntisezerana,Male,1978-02-25
+Burundi,Route Nationale 1 9,Muramvya,Muramvya,BP 120,Diane Nshimirimana,Female,1993-07-04
+Burundi,Avenue de la Revolution 33,Bujumbura,Bujumbura Mairie,BP 600,Alain Ndikumana,Male,1986-10-18
+Burundi,Rue de l'Hopital 2,Kirundo,Kirundo,BP 550,Odette Ntahonvukiye,Female,1997-04-12
+Burundi,Avenue de la Gare 11,Rutana,Rutana,BP 650,Joseph Nduwimana,Male,1981-09-05
+Burundi,Route de Cibitoke 6,Cibitoke,Cibitoke,BP 700,Sylvie Kinigi,Female,1989-11-20
+Burundi,Place de l'Unite 1,Gitega,Gitega,BP 220,Domitien Ndayizeye,Male,1979-03-08
+Caribbean Netherlands,Kaya Grandi 10,Kralendijk,Bonaire,CN-0001,Jan Willem,Male,1980-04-12
+Caribbean Netherlands,Kaya Korona 25,Kralendijk,Bonaire,CN-0002,Maria Pourier,Female,1992-09-25
+Caribbean Netherlands,Oranjebaaiweg 5,Oranjestad,Sint Eustatius,CN-0003,Clyde van Putten,Male,1975-11-03
+Caribbean Netherlands,Park Lane 22,The Bottom,Saba,CN-0004,Sarah Johnson,Female,1988-02-18
+Caribbean Netherlands,Boulevard Gobernador 15,Kralendijk,Bonaire,CN-0005,Rignald Lak,Male,1995-07-30
+Caribbean Netherlands,Kerkweg 8,Oranjestad,Sint Eustatius,CN-0006,Jessica Berkel,Female,1983-12-05
+Caribbean Netherlands,Windwardside Main Rd 3,Windwardside,Saba,CN-0007,Peter Granger,Male,1990-05-22
+Caribbean Netherlands,Kaya L.D. Gerharts 33,Kralendijk,Bonaire,CN-0008,Sanne Janga,Female,1986-08-14
+Caribbean Netherlands,Fort Oranje Straat 4,Oranjestad,Sint Eustatius,CN-0009,Mark Woodley,Male,1979-01-09
+Caribbean Netherlands,Troy Hill Drive 7,The Bottom,Saba,CN-0010,Helen Hassell,Female,1998-03-28
+Caribbean Netherlands,Kaya Nikiboko Zuid 11,Kralendijk,Bonaire,CN-0011,Elvis Thode,Male,1982-10-15
+Caribbean Netherlands,Rosemary Lane 55,Oranjestad,Sint Eustatius,CN-0012,Brenda Spanner,Female,1991-06-07
+Caribbean Netherlands,Hell's Gate Rd 2,Hell's Gate,Saba,CN-0013,Chris Zagers,Male,1985-11-20
+Caribbean Netherlands,Kaya Amsterdam 9,Kralendijk,Bonaire,CN-0014,Dianne Emerenciana,Female,1977-04-02
+Caribbean Netherlands,Whitewall Rd 6,Oranjestad,Sint Eustatius,CN-0015,Franklin Brown,Male,1993-09-12
+Colombia,Carrera 7 12-34,Bogota,Cundinamarca,11001,Juan Valdez,Male,1985-05-20
+Colombia,Calle 10 43-21,Medellin,Antioquia,05001,Maria Rodriguez,Female,1991-08-12
+Colombia,Avenida Santander 5,Cartagena,Bolivar,13001,Carlos Vives,Male,1980-02-15
+Colombia,Calle 5 22-10,Cali,Valle del Cauca,76001,Sofia Vergara,Female,1988-11-03
+Colombia,Carrera 43 70-15,Barranquilla,Atlantico,08001,Gabriel Garcia,Male,1995-04-25
+Colombia,Calle 36 15-22,Bucaramanga,Santander,68001,Camila Cabello,Female,1990-09-30
+Colombia,Avenida 6 10-40,Cucuta,Norte de Santander,54001,James Rodriguez,Male,1978-12-10
+Colombia,Carrera 3 8-12,Ibague,Tolima,73001,Shakira Mebarak,Female,1983-06-18
+Colombia,Calle 22 14-55,Pereira,Risaralda,66001,Falcao Garcia,Male,1986-01-22
+Colombia,Carrera 5 9-33,Santa Marta,Magdalena,47001,Paulina Vega,Female,1993-07-05
+Colombia,Calle 11 4-20,Manizales,Caldas,17001,Juanes Aristizabal,Male,1981-03-14
+Colombia,Avenida Bolivar 2,Armenia,Quindio,63001,Catalina Sandino,Female,1997-10-08
+Colombia,Carrera 9 18-45,Neiva,Huila,41001,Nairo Quintana,Male,1976-08-28
+Colombia,Calle 30 5-11,Pasto,Narino,52001,Mariana Pajon,Female,1989-05-11
+Colombia,Carrera 15 20-30,Villavicencio,Meta,50001,Egan Bernal,Male,1992-12-01
+Croatia,Ilica 10,Zagreb,Zagreb,10000,Ivan Horvat,Male,1982-04-10
+Croatia,Riva 5,Split,Split-Dalmatia,21000,Ana Kovac,Female,1990-08-25
+Croatia,Korzo 22,Rijeka,Primorje-Gorski Kotar,51000,Marko Babic,Male,1978-01-15
+Croatia,Stradun 15,Dubrovnik,Dubrovnik-Neretva,20000,Marija Lovric,Female,1988-06-30
+Croatia,Kapucinski trg 8,Varazdin,Varazdin,42000,Josip Peric,Male,1995-11-20
+Croatia,Narodni trg 3,Zadar,Zadar,23000,Ivana Juric,Female,1985-03-05
+Croatia,Flanaticka 12,Pula,Istria,52100,Tomislav Markovic,Male,1991-09-12
+Croatia,Europska avenija 7,Osijek,Osijek-Baranja,31000,Petra Knezevic,Female,1983-05-18
+Croatia,Dr. Franje Tudmana 4,Sibenik,Sibenik-Knin,22000,Luka Modric,Male,1975-12-28
+Croatia,Trg bana Jelacica 1,Karlovac,Karlovac,47000,Maja Bozic,Female,1998-02-14
+Croatia,Vukovarska 9,Slavonski Brod,Brod-Posavina,35000,Ante Rebic,Male,1989-07-07
+Croatia,Zagrebacka 20,Velika Gorica,Zagreb County,10410,Sanja Jovanovic,Female,1993-10-22
+Croatia,Frankopanska 6,Sisak,Sisak-Moslavina,44000,Filip Hrgovic,Male,1980-04-03
+Croatia,Nazorova 11,Vinkovci,Vukovar-Srijem,32100,Blanka Vlasic,Female,1994-01-19
+Croatia,Stjepana Radica 2,Bjelovar,Bjelovar-Bilogora,43000,Mateo Kovacic,Male,1986-08-09
+Denmark,Stroget 10,Copenhagen,Capital,1160,Lars Nielsen,Male,1980-05-15
+Denmark,Vestergade 5,Aarhus,Central Denmark,8000,Mette Jensen,Female,1992-09-22
+Denmark,Kongensgade 22,Odense,Southern Denmark,5000,Peter Hansen,Male,1978-11-05
+Denmark,Boulevarden 15,Aalborg,North Denmark,9000,Helle Pedersen,Female,1995-01-30
+Denmark,Torvet 8,Esbjerg,Southern Denmark,6700,Soren Andersen,Male,1988-03-14
+Denmark,Norregade 3,Vejle,Southern Denmark,7100,Lotte Christensen,Female,1983-07-25
+Denmark,Algade 12,Roskilde,Zealand,4000,Thomas Larsen,Male,1990-12-10
+Denmark,Bredgade 7,Herning,Central Denmark,7400,Anna Sorensen,Female,1986-04-18
+Denmark,Ostergade 4,Horsens,Central Denmark,8700,Michael Rasmussen,Male,1979-02-05
+Denmark,Jernbanegade 20,Kolding,Southern Denmark,6000,Camilla Jorgensen,Female,1993-08-22
+Denmark,Strandvejen 9,Helsingor,Capital,3000,Anders Petersen,Male,1982-06-15
+Denmark,Sondergade 55,Silkeborg,Central Denmark,8600,Maria Madsen,Female,1997-10-30
+Denmark,Havnegade 11,Randers,Central Denmark,8900,Christian Kristensen,Male,1981-11-25
+Denmark,Vesterbro 2,Viborg,Central Denmark,8800,Julie Olsen,Female,1989-05-01
+Denmark,Storegade 6,Ronne,Capital,3700,Jens Thomsen,Male,1991-09-12
+Ecuador,Avenida Amazonas 100,Quito,Pichincha,170150,Luis Correa,Male,1982-04-12
+Ecuador,Avenida 9 de Octubre 55,Guayaquil,Guayas,090150,Maria Sanchez,Female,1990-08-20
+Ecuador,Calle Larga 22,Cuenca,Azuay,010150,Carlos Perez,Male,1975-12-03
+Ecuador,Avenida Quito 15,Santo Domingo,Santo Domingo,230150,Ana Diaz,Female,1988-02-25
+Ecuador,Calle Bolivar 8,Ambato,Tungurahua,180150,Jorge Ortiz,Male,1995-07-10
+Ecuador,Avenida Cevallos 3,Machala,El Oro,070150,Sofia Torres,Female,1983-11-14
+Ecuador,Calle Rocafuerte 12,Manta,Manabi,130202,Pedro Vera,Male,1990-01-30
+Ecuador,Avenida 25 de Junio 4,Loja,Loja,110150,Carmen Lopez,Female,1986-06-05
+Ecuador,Calle 10 de Agosto 9,Riobamba,Chimborazo,060150,Manuel Castro,Male,1979-03-22
+Ecuador,Malecon 2000 5,Esmeraldas,Esmeraldas,080150,Rosa Flores,Female,1993-08-18
+Ecuador,Avenida del Ejercito 33,Ibarra,Imbabura,100150,Jose Morales,Male,1981-05-12
+Ecuador,Calle Guayaquil 11,Portoviejo,Manabi,130150,Elena Ruiz,Female,1997-10-25
+Ecuador,Avenida Unidad Nacional 7,Latacunga,Cotopaxi,050150,Juan Romero,Male,1984-09-08
+Ecuador,Calle Sucre 2,Babahoyo,Los Rios,120150,Gabriela Mendoza,Female,1992-12-15
+Ecuador,Avenida 15 de Noviembre 20,Tena,Napo,150150,Antonio Vargas,Male,1989-02-10
+Ethiopia,Bole Road 10,Addis Ababa,Addis Ababa,1000,Abebe Bikila,Male,1980-03-15
+Ethiopia,Piazza 5,Addis Ababa,Addis Ababa,1000,Sara Menker,Female,1991-08-20
+Ethiopia,Kebele 12 22,Dire Dawa,Dire Dawa,3000,Haile Gebrselassie,Male,1975-11-05
+Ethiopia,Meskel Square 8,Mekelle,Tigray,7000,Tirunesh Dibaba,Female,1988-02-10
+Ethiopia,Lake Tana Rd 15,Bahir Dar,Amhara,6000,Kenenisa Bekele,Male,1995-06-28
+Ethiopia,Jimma Road 3,Jimma,Oromia,1000,Derartu Tulu,Female,1983-09-15
+Ethiopia,Harar Gate 10,Harar,Harari,3200,Mulatu Astatke,Male,1990-01-22
+Ethiopia,Hawassa Main St 7,Hawassa,Sidama,4000,Meseret Defar,Female,1986-04-18
+Ethiopia,Gondar Castle Rd 4,Gondar,Amhara,6200,Tewodros Kasshun,Male,1979-12-05
+Ethiopia,Adama Expressway 9,Adama,Oromia,1000,Genzebe Dibaba,Female,1993-07-30
+Ethiopia,Axum Obelisk Rd 2,Axum,Tigray,7000,Almaz Ayana,Female,1982-03-12
+Ethiopia,Arba Minch St 11,Arba Minch,SNNPR,4400,Tariku Bekele,Male,1997-10-05
+Ethiopia,Dessie Main Rd 6,Dessie,Amhara,1000,Etenesh Diro,Female,1981-11-25
+Ethiopia,Jijiga Road 14,Jijiga,Somali,5000,Muktar Edris,Male,1989-05-14
+Ethiopia,Shashamane Rd 20,Shashamane,Oromia,1000,Gelete Burka,Female,1992-09-01
+Gabon,Boulevard Triomphal 10,Libreville,Estuaire,BP 100,Jean Ping,Male,1982-05-20
+Gabon,Avenue de la Paix 25,Port-Gentil,Ogooue-Maritime,BP 500,Sylvia Bongo,Female,1990-08-12
+Gabon,Rue de la Poste 5,Franceville,Haut-Ogooue,BP 200,Pierre Emerick,Male,1978-11-05
+Gabon,Route Nationale 2 22,Oyem,Woleu-Ntem,BP 300,Rose Francine,Female,1988-01-30
+Gabon,Place de l'Independance 15,Moanda,Haut-Ogooue,BP 250,Ali Bongo,Male,1995-06-15
+Gabon,Boulevard Leon Mba 8,Mouila,Ngounie,BP 400,Paule Berthe,Female,1983-09-22
+Gabon,Rue des Ecoles 3,Lambarene,Moyen-Ogooue,BP 150,Andre Mba,Male,1990-03-10
+Gabon,Avenue Savorgnan 12,Tchibanga,Nyanga,BP 350,Honorine Dossou,Female,1986-07-05
+Gabon,Route de Makokou 4,Makokou,Ogooue-Ivindo,BP 450,Daniel Ona,Male,1979-12-18
+Gabon,Quartier Louis 9,Libreville,Estuaire,BP 105,Malika Bongo,Female,1993-04-28
+Gabon,Rue de l'Hopital 2,Koulamoutou,Ogooue-Lolo,BP 550,Guy Nzouba,Male,1981-10-12
+Gabon,Place des Fetes 7,Port-Gentil,Ogooue-Maritime,BP 510,Chantal Myboto,Female,1997-02-05
+Gabon,Boulevard Bord de Mer 11,Libreville,Estuaire,BP 202,Bruno Ben,Male,1985-11-20
+Gabon,Rue du Marche 55,Bitam,Woleu-Ntem,BP 310,Laure Olga,Female,1991-06-08
+Gabon,Avenue du Gouverneur 14,Gamboma,Plateaux,BP 420,Fidele Pecou,Male,1989-09-15
+Grenada,Carenage 10,St. George's,St. George,GR1100,Kirani James,Male,1992-09-01
+Grenada,Grand Anse Main Rd 5,Grand Anse,St. George,GR1200,Jennifer Hosten,Female,1947-10-31
+Grenada,Victoria Street 22,Grenville,St. Andrew,GR1300,Keith Mitchell,Male,1946-11-12
+Grenada,Sauteurs Main St 8,Sauteurs,St. Patrick,GR1400,Cecile La Grenade,Female,1952-12-30
+Grenada,Gouyave Road 15,Gouyave,St. John,GR1500,Anderson Peters,Male,1997-10-21
+Grenada,St. David's Main Rd 3,St. David's,St. David,GR1600,Alleyne Francique,Male,1976-06-07
+Grenada,Hillsborough St 12,Hillsborough,Carriacou,GR1700,Hazel-Ann Regis,Female,1981-02-01
+Grenada,Lucas Street 7,St. George's,St. George,GR1100,Junior Murray,Male,1968-01-20
+Grenada,Westerhall Road 4,Westerhall,St. David,GR1600,Kurt Felix,Male,1988-07-04
+Grenada,Belmont Estate Rd 9,St. Patrick,St. Patrick,GR1400,Lindon Victor,Male,1993-02-28
+Grenada,Morne Rouge Rd 2,St. George's,St. George,GR1100,Kanika Beckles,Female,1991-10-03
+Grenada,Tivoli Road 11,Tivoli,St. Andrew,GR1300,Shalrie Joseph,Male,1978-05-24
+Grenada,Concord Main Rd 6,Concord,St. John,GR1500,Sherry Fletcher,Female,1982-01-17
+Grenada,Petite Martinique Rd 1,Petite Martinique,Petite Martinique,GR1800,Devon Smith,Male,1981-10-21
+Grenada,Young Street 20,St. George's,St. George,GR1100,Neisha Bernard,Female,1974-01-21
+Indonesia,Jalan Sudirman 10,Jakarta,DKI Jakarta,10220,Budi Santoso,Male,1980-04-12
+Indonesia,Jalan Malioboro 25,Yogyakarta,DI Yogyakarta,55213,Siti Aminah,Female,1992-09-25
+Indonesia,Jalan Tunjungan 5,Surabaya,East Java,60275,Agus Salim,Male,1975-11-03
+Indonesia,Jalan Asia Afrika 22,Bandung,West Java,40111,Dewi Lestari,Female,1988-02-18
+Indonesia,Jalan Gajah Mada 15,Medan,North Sumatra,20151,Eko Yuli,Male,1995-07-30
+Indonesia,Jalan Pemuda 8,Semarang,Central Java,50132,Rina Nose,Female,1983-12-05
+Indonesia,Jalan Legian 3,Kuta,Bali,80361,I Wayan,Male,1990-05-22
+Indonesia,Jalan Pettarani 33,Makassar,South Sulawesi,90222,Nurul Arifin,Female,1986-08-14
+Indonesia,Jalan Sudirman 4,Pekanbaru,Riau,28111,Bambang Pamungkas,Male,1979-01-09
+Indonesia,Jalan Khatulistiwa 7,Pontianak,West Kalimantan,78243,Sri Mulyani,Female,1998-03-28
+Indonesia,Jalan Merdeka 11,Palembang,South Sumatra,30135,Taufik Hidayat,Male,1982-10-15
+Indonesia,Jalan Slamet Riyadi 55,Solo,Central Java,57111,Dian Sastro,Female,1991-06-07
+Indonesia,Jalan Sana 2,Jayapura,Papua,99111,Boaz Solossa,Male,1985-11-20
+Indonesia,Jalan Ahmad Yani 9,Banjarmasin,South Kalimantan,70233,Agnez Mo,Female,1977-04-02
+Indonesia,Jalan Sam Ratulangi 6,Manado,North Sulawesi,95111,Rio Haryanto,Male,1993-09-12
+Italy,Via del Corso 10,Rome,Lazio,00186,Marco Rossi,Male,1982-05-15
+Italy,Via Montenapoleone 25,Milan,Lombardy,20121,Giulia Bianchi,Female,1990-08-20
+Italy,Via Toledo 5,Naples,Campania,80132,Antonio Esposito,Male,1978-12-05
+Italy,Via Roma 22,Turin,Piedmont,10121,Francesca Ferrari,Female,1988-02-25
+Italy,Calle Larga XXII Marzo 15,Venice,Veneto,30124,Alessandro Ricci,Male,1995-07-10
+Italy,Via de' Tornabuoni 8,Florence,Tuscany,50123,Chiara Conti,Female,1983-11-14
+Italy,Via Indipendenza 3,Bologna,Emilia-Romagna,40121,Francesco Romano,Male,1990-01-30
+Italy,Via Etnea 12,Catania,Sicily,95131,Sofia Greco,Female,1986-06-05
+Italy,Via Sparano 9,Bari,Puglia,70121,Giuseppe Gallo,Male,1979-03-22
+Italy,Via Maqueda 2,Palermo,Sicily,90133,Elena Costa,Female,1993-08-18
+Italy,Via Mazzini 55,Verona,Veneto,37121,Davide Bruno,Male,1981-05-12
+Italy,Corso Italia 11,Genoa,Liguria,16145,Martina Rizzo,Female,1997-10-25
+Italy,Via Garibaldi 4,Messina,Sicily,98122,Lorenzo Marino,Male,1984-09-08
+Italy,Via Rizzoli 7,Bologna,Emilia-Romagna,40125,Valentina Moretti,Female,1992-12-15
+Italy,Viale Ceccarini 20,Riccione,Emilia-Romagna,47838,Andrea Barbieri,Male,1989-02-10
+Latvia,Brivibas iela 10,Riga,Riga,LV-1010,Janis Berzins,Male,1980-03-12
+Latvia,Lielais prospekts 25,Ventspils,Ventspils,LV-3601,Liga Kalnina,Female,1992-07-22
+Latvia,Rigas iela 5,Daugavpils,Daugavpils,LV-5401,Andris Ozols,Male,1978-11-05
+Latvia,Liela iela 22,Jelgava,Jelgava,LV-3001,Ilze Liepina,Female,1988-01-30
+Latvia,Juras iela 15,Liepaja,Liepaja,LV-3401,Maris krumins,Male,1995-06-15
+Latvia,Rigas iela 8,Valmiera,Valmiera,LV-4201,Dace Balode,Female,1983-09-22
+Latvia,Pils iela 3,Kuldiga,Kuldiga,LV-3301,Ivars Jansons,Male,1990-02-10
+Latvia,Vienibas iela 12,Rezekne,Rezekne,LV-4601,Sandra Peterosne,Female,1986-05-18
+Latvia,Lenasu iela 9,Jurmala,Jurmala,LV-2015,Kaspars Vanags,Male,1979-12-30
+Latvia,Kuldigas iela 4,Saldus,Saldus,LV-3801,Inese Berzina,Female,1993-08-14
+Latvia,Brivibas iela 7,Ogre,Ogre,LV-5001,Edgars Silins,Male,1981-11-20
+Latvia,Talsu iela 11,Tukums,Tukums,LV-3101,Zane Eglite,Female,1997-04-05
+Latvia,Rigas iela 50,Jekabpils,Jekabpils,LV-5201,Aivars Zarin,Male,1985-01-25
+Latvia,Katoļu iela 6,Ludza,Ludza,LV-5701,Kristine Vitola,Female,1991-09-12
+Latvia,Parka iela 2,Cesis,Cesis,LV-4101,Martins Dukurs,Male,1989-06-08
+Moldova,Stefan cel Mare 10,Chisinau,Chisinau,MD-2001,Ion Popescu,Male,1985-05-20
+Moldova,Strada Decebal 22,Balti,Balti,MD-3100,Maria Rusu,Female,1991-08-12
+Moldova,Strada Independentei 5,Cahul,Cahul,MD-3900,Vasile Moraru,Male,1980-02-15
+Moldova,Strada Lenin 12,Comrat,Gagauzia,MD-3800,Elena Sirbu,Female,1988-11-03
+Moldova,Strada 31 August 15,Orhei,Orhei,MD-3500,Andrei Ciobanu,Male,1995-04-25
+Moldova,Strada Mihai Eminescu 8,Ungheni,Ungheni,MD-3600,Ana Grosu,Female,1990-09-30
+Moldova,Strada Pacii 3,Soroca,Soroca,MD-3000,Dumitru Lungu,Male,1978-12-10
+Moldova,Strada Victoriei 20,Tiraspol,Transnistria,MD-3300,Tatiana Ivanov,Female,1983-06-18
+Moldova,Strada Alexandru cel Bun 7,Hincesti,Hincesti,MD-3400,Gheorghe Munteanu,Male,1986-01-22
+Moldova,Strada Tighina 4,Bender,Bender,MD-3200,Natalia Rotaru,Female,1993-07-05
+Moldova,Strada Libertatii 11,Edinet,Edinet,MD-4600,Mihai Cebotari,Male,1981-03-14
+Moldova,Strada Boris Glavan 6,Ribnita,Transnistria,MD-5500,Svetlana Cojocaru,Female,1997-10-08
+Moldova,Strada Chisinaului 9,Ialoveni,Ialoveni,MD-6801,Sergiu Turcan,Male,1976-08-28
+Moldova,Strada Stefan Voda 2,Causeni,Causeni,MD-4301,Valentina Ursu,Female,1989-05-11
+Moldova,Strada Unirii 55,Straseni,Straseni,MD-3701,Igor Dodon,Male,1992-12-01
+New Zealand,Queen Street 100,Auckland,Auckland,1010,James Smith,Male,1980-04-12
+New Zealand,Lambton Quay 25,Wellington,Wellington,6011,Olivia Jones,Female,1992-09-25
+New Zealand,Colombo Street 55,Christchurch,Canterbury,8011,William Brown,Male,1975-11-03
+New Zealand,Victoria Street 10,Hamilton,Waikato,3204,Charlotte Wilson,Female,1988-02-18
+New Zealand,George Street 15,Dunedin,Otago,9016,Thomas Taylor,Male,1995-07-30
+New Zealand,The Strand 8,Tauranga,Bay of Plenty,3110,Mia Evans,Female,1983-12-05
+New Zealand,Emerson Street 3,Napier,Hawke's Bay,4110,Jack Robinson,Male,1990-05-22
+New Zealand,Dee Street 33,Invercargill,Southland,9810,Ava Thompson,Female,1986-08-14
+New Zealand,Devon Street 4,New Plymouth,Taranaki,4310,Oliver White,Male,1979-01-09
+New Zealand,Trafalgar Street 7,Nelson,Nelson,7010,Isla Martin,Female,1998-03-28
+New Zealand,Gladstone Road 12,Gisborne,Gisborne,4010,Lucas Anderson,Male,1982-10-15
+New Zealand,Victoria Avenue 9,Whanganui,Manawatu-Whanganui,4500,Grace Kelly,Female,1991-06-07
+New Zealand,Broadway 2,Palmerston North,Manawatu-Whanganui,4410,Ethan King,Male,1985-11-20
+New Zealand,Bank Street 6,Whangarei,Northland,0110,Sophie Scott,Female,1977-04-02
+New Zealand,Stafford Street 20,Timaru,Canterbury,7910,Harry Green,Male,1993-09-12
+Philippines,Ayala Avenue 10,Makati,Metro Manila,1226,Jose Rizal,Male,1982-06-19
+Philippines,Session Road 5,Baguio,Benguet,2600,Maria Clara,Female,1990-12-30
+Philippines,Colon Street 22,Cebu City,Cebu,6000,Juan dela Cruz,Male,1975-11-05
+Philippines,Roxas Avenue 15,Davao City,Davao del Sur,8000,Gabriela Silang,Female,1988-03-14
+Philippines,Rizal Street 8,Legazpi,Albay,4500,Andres Bonifacio,Male,1995-11-30
+Philippines,Lacson Street 3,Bacolod,Negros Occidental,6100,Lea Salonga,Female,1983-02-22
+Philippines,MacArthur Highway 12,San Fernando,Pampanga,2000,Manny Pacquiao,Male,1978-12-17
+Philippines,Magsaysay Avenue 7,Naga,Camarines Sur,4400,Catriona Gray,Female,1994-01-06
+Philippines,Burgos Street 4,Tacloban,Leyte,6500,Emilio Aguinaldo,Male,1980-03-22
+Philippines,Real Street 20,Dumaguete,Negros Oriental,6200,Pia Wurtzbach,Female,1989-09-24
+Philippines,Quezon Avenue 9,Iloilo City,Iloilo,5000,Lapu Lapu,Male,1991-04-27
+Philippines,Maharlika Highway 55,Cabanatuan,Nueva Ecija,3100,Gloria Arroyo,Female,1947-04-05
+Philippines,Pilar Street 6,Zamboanga City,Zamboanga del Sur,7000,Rodrigo Duterte,Male,1945-03-28
+Philippines,Rizal Avenue 11,Puerto Princesa,Palawan,5300,Corazon Aquino,Female,1933-01-25
+Philippines,Aguinaldo Highway 2,Tagaytay,Cavite,4120,Benigno Aquino,Male,1960-02-08
+Romania,Calea Victoriei 10,Bucharest,Bucharest,010061,Andrei Popa,Male,1980-05-15
+Romania,Piata Unirii 5,Cluj-Napoca,Cluj,400015,Maria Radu,Female,1992-09-22
+Romania,Strada Republicii 22,Brasov,Brasov,500030,Ionut Dumitru,Male,1978-11-05
+Romania,Bulevardul Stefan cel Mare 15,Iasi,Iasi,700124,Elena Stoica,Female,1995-01-30
+Romania,Piata Victoriei 8,Timisoara,Timis,300006,Alexandru Ionescu,Male,1988-03-14
+Romania,Strada Domneasca 3,Galati,Galati,800215,Ana Gheorghe,Female,1983-07-25
+Romania,Bulevardul Decebal 12,Craiova,Dolj,200440,Gabriel Marin,Male,1990-12-10
+Romania,Strada Mare 7,Sibiu,Sibiu,550163,Cristina Stan,Female,1986-04-18
+Romania,Bulevardul Tomis 4,Constanta,Constanta,900742,Marius Dobre,Male,1979-02-05
+Romania,Calea Bucuresti 20,Ploiesti,Prahova,100520,Roxana Matei,Female,1993-08-22
+Romania,Strada Crisan 9,Oradea,Bihor,410002,Florin Petrescu,Male,1982-06-15
+Romania,Bulevardul 1 Decembrie 55,Alba Iulia,Alba,510010,Daniela Munteanu,Female,1997-10-30
+Romania,Strada Unirii 11,Suceava,Suceava,720018,Adrian Neagu,Male,1981-11-25
+Romania,Piata Trandafirilor 2,Targu Mures,Mures,540053,Simona Halep,Female,1989-05-01
+Romania,Strada Nicolae Balcescu 6,Pitesti,Arges,110040,Valentin Serban,Male,1991-09-12
+Singapore,Orchard Road 100,Singapore,Central,238840,Tan Wei Ming,Male,1985-03-12
+Singapore,Marina Boulevard 10,Singapore,Central,018981,Lim Xiao Yun,Female,1990-07-22
+Singapore,Serangoon Road 55,Singapore,North East,218000,Ravi Kumar,Male,1978-11-05
+Singapore,Raffles Place 1,Singapore,Central,048616,Lee Siew Ling,Female,1995-01-30
+Singapore,Tampines Central 22,Singapore,East,529538,Ahmad bin Ali,Male,1988-09-14
+Singapore,Jurong East St 12,Singapore,West,609600,Siti Rahimah,Female,1983-05-18
+Singapore,Woodlands Ave 5,Singapore,North,730000,Chua Seng Huat,Male,1991-12-03
+Singapore,Beach Road 33,Singapore,Central,189763,Nurul Huda,Female,1998-08-10
+Singapore,Holland Avenue 8,Singapore,Central,278995,James Tan,Male,1975-04-20
+Singapore,Bedok North St 4,Singapore,East,460000,Fatimah Hassan,Female,1989-02-15
+Singapore,Clementi Ave 3 20,Singapore,West,129905,Goh Chok Tong,Male,1993-10-28
+Singapore,Yishun Ring Rd 11,Singapore,North,760000,Joseph Schooling,Male,1995-06-16
+Singapore,Punggol Central 6,Singapore,North East,828761,Fandi Ahmad,Male,1962-05-29
+Singapore,Bugis Street 2,Singapore,Central,188867,Stefanie Sun,Female,1978-07-23
+Singapore,Sentosa Gateway 7,Singapore,South,098269,JJ Lin,Male,1981-03-27
+South Korea,Gangnam-daero 100,Seoul,Seoul,06000,Kim Min-jun,Male,1982-04-12
+South Korea,Haeundae-ro 55,Busan,Busan,48000,Lee Ji-eun,Female,1993-05-16
+South Korea,Dongseong-ro 22,Daegu,Daegu,41900,Park Ji-sung,Male,1981-02-25
+South Korea,Guwol-ro 15,Incheon,Incheon,21500,Choi Soo-young,Female,1990-02-10
+South Korea,Sangmu-daero 8,Gwangju,Gwangju,61900,Jung Woo-sung,Male,1973-03-20
+South Korea,Dunsan-ro 3,Daejeon,Daejeon,35200,Song Hye-kyo,Female,1981-11-22
+South Korea,Samsan-ro 12,Ulsan,Ulsan,44600,Son Heung-min,Male,1992-07-08
+South Korea,Paldal-ro 7,Suwon,Gyeonggi,16000,Bae Suzy,Female,1994-10-10
+South Korea,Jungang-ro 4,Jeju,Jeju,63000,Gong Yoo,Male,1979-07-10
+South Korea,Baekje-daero 20,Jeonju,Jeonbuk,54000,Kim Tae-hee,Female,1980-03-29
+South Korea,Namhangang-ro 9,Chungju,Chungbuk,27000,Hyun Bin,Male,1982-09-25
+South Korea,Gyeonggijeon-gil 2,Jeonju,Jeonbuk,55000,Park Shin-hye,Female,1990-02-18
+South Korea,Seomun-ro 11,Cheongju,Chungbuk,28500,Lee Min-ho,Male,1987-06-22
+South Korea,Posco-daero 6,Pohang,Gyeongbuk,37600,Jun Ji-hyun,Female,1981-10-30
+South Korea,Sacheon-daero 55,Gangneung,Gangwon,25500,Psy,Male,1977-12-31
+Taiwan (China),Xinyi Road 100,Taipei,Taipei,110,Chen Wei-ling,Male,1980-05-15
+Taiwan (China),Zhongzheng Road 25,Kaohsiung,Kaohsiung,800,Lin Chi-ling,Female,1974-11-29
+Taiwan (China),Taiwan Boulevard 55,Taichung,Taichung,407,Jay Chou,Male,1979-01-18
+Taiwan (China),Minsheng Road 12,Tainan,Tainan,700,Tsai Ing-wen,Female,1956-08-31
+Taiwan (China),Wenhua Road 8,Chiayi,Chiayi,600,Wang Chien-ming,Male,1980-03-31
+Taiwan (China),Guangfu Road 15,Hsinchu,Hsinchu,300,Jolin Tsai,Female,1980-09-15
+Taiwan (China),Zhonghua Road 3,Taoyuan,Taoyuan,330,Lee Ang,Male,1954-10-23
+Taiwan (China),Ren'ai Road 9,Keelung,Keelung,200,Shu Qi,Female,1976-04-16
+Taiwan (China),Zhongshan Road 20,Hualien,Hualien,970,Show Lo,Male,1979-07-30
+Taiwan (China),Fuxing Road 4,Yilan,Yilan,260,Vivian Hsu,Female,1975-03-19
+Taiwan (China),Datong Road 7,Taitung,Taitung,950,A-Mei,Female,1972-08-09
+Taiwan (China),Xinsheng Road 11,Changhua,Changhua,500,Richie Jen,Male,1966-06-23
+Taiwan (China),Minquan Road 6,Pingtung,Pingtung,900,Ella Chen,Female,1981-06-18
+Taiwan (China),Beimen Road 2,Tainan,Tainan,704,Jerry Yan,Male,1977-01-01
+Taiwan (China),Nanjing East Road 33,Taipei,Taipei,105,Ruby Lin,Female,1976-01-27
+Ukraine,Khreshchatyk 10,Kyiv,Kyiv City,01001,Andriy Shevchenko,Male,1976-09-29
+Ukraine,Deribasovskaya 5,Odesa,Odesa,65000,Milla Jovovich,Female,1975-12-17
+Ukraine,Sumska Street 22,Kharkiv,Kharkiv,61000,Volodymyr Zelenskyy,Male,1978-01-25
+Ukraine,Prospekt Svobody 15,Lviv,Lviv,79000,Ruslana Lyzhychko,Female,1973-05-24
+Ukraine,Sobornyi Avenue 8,Zaporizhzhia,Zaporizhzhia,69000,Sergey Bubka,Male,1963-12-04
+Ukraine,Dmytro Yavornytsky Ave 3,Dnipro,Dnipropetrovsk,49000,Yulia Tymoshenko,Female,1960-11-27
+Ukraine,Kobylianskoi Street 12,Chernivtsi,Chernivtsi,58000,Mila Kunis,Female,1983-08-14
+Ukraine,Soborna Street 7,Vinnytsia,Vinnytsia,21000,Petro Poroshenko,Male,1965-09-26
+Ukraine,Myru Avenue 4,Mariupol,Donetsk,87500,Olga Kurylenko,Female,1979-11-14
+Ukraine,Admiral Makarov St 20,Mykolaiv,Mykolaiv,54000,Oleksandr Usyk,Male,1987-01-17
+Ukraine,Kyivska Street 9,Zhytomyr,Zhytomyr,10000,Lesia Ukrainka,Female,1871-02-25
+Ukraine,Shevchenka Boulevard 2,Cherkasy,Cherkasy,18000,Vitali Klitschko,Male,1971-07-19
+Ukraine,Independence Avenue 11,Kherson,Kherson,73000,Jamala,Female,1983-08-27
+Ukraine,Universytetska St 6,Uzhhorod,Zakarpattia,88000,Vasyl Lomachenko,Male,1988-02-17
+Ukraine,Frunze Street 55,Poltava,Poltava,36000,Nikolai Gogol,Male,1809-04-01
+Venezuela,Avenida Bolivar 10,Caracas,Distrito Capital,1010,Simon Bolivar,Male,1783-07-24
+Venezuela,Calle 5 de Julio 25,Maracaibo,Zulia,4001,Chiquinquirá Delgado,Female,1972-08-17
+Venezuela,Avenida Constitucion 5,Valencia,Carabobo,2001,Hugo Chavez,Male,1954-07-28
+Venezuela,Carrera 19 22,Barquisimeto,Lara,3001,Gustavo Dudamel,Male,1981-01-26
+Venezuela,Avenida Las Delicias 15,Maracay,Aragua,2101,Alicia Machado,Female,1976-12-06
+Venezuela,Paseo Orinoco 8,Ciudad Bolivar,Bolivar,8001,Ruben Limardo,Male,1985-08-03
+Venezuela,Avenida Municipal 3,Puerto La Cruz,Anzoategui,6023,Yulimar Rojas,Female,1995-10-21
+Venezuela,Calle Real 12,Merida,Merida,5101,Stefanía Fernández,Female,1990-09-04
+Venezuela,Avenida 4 de Mayo 7,Porlamar,Nueva Esparta,6301,Miguel Cabrera,Male,1983-04-18
+Venezuela,Calle 26 4,San Cristobal,Tachira,5001,Edgar Ramirez,Male,1977-03-25
+Venezuela,Avenida Venezuela 20,Cumana,Sucre,6101,Antonio Jose de Sucre,Male,1795-02-03
+Venezuela,Calle Bolivar 9,Barinas,Barinas,5201,Jorge Linares,Male,1985-08-22
+Venezuela,Avenida Miranda 2,Coro,Falcon,4101,Dayana Mendoza,Female,1986-06-01
+Venezuela,Calle 10 55,Acarigua,Portuguesa,3301,Jose Salomon Rondon,Male,1989-09-16
+Venezuela,Avenida Libertador 11,Maturin,Monagas,6201,Gaby Espino,Female,1977-11-15
+Algeria,Didouche Mourad St 10,Algiers,Algiers,16000,Khaled Hadj,Male,1960-02-29
+Algeria,Emir Abdelkader Blvd 25,Oran,Oran,31000,Souad Massi,Female,1972-08-23
+Algeria,Abane Ramdane St 5,Constantine,Constantine,25000,Ahlam Mosteghanemi,Female,1953-04-13
+Algeria,Seybouse Road 22,Annaba,Annaba,23000,Riyad Mahrez,Male,1991-02-21
+Algeria,1st November St 15,Batna,Batna,05000,Rabah Madjer,Male,1958-12-15
+Algeria,Souidani Boudjemaa 8,Setif,Setif,19000,Warda Al-Jazairia,Female,1939-07-22
+Algeria,Tariq Ibn Ziyad 3,Tlemcen,Tlemcen,13000,Cheb Mami,Male,1966-07-11
+Algeria,Avenue de l'ALN 12,Bejaia,Bejaia,06000,Zinedine Zidane,Male,1972-06-23
+Algeria,Oasis Road 7,Biskra,Biskra,07000,Mohammed Dib,Male,1920-07-21
+Algeria,Route de Ghardaia 4,Ouargla,Ouargla,30000,Assia Djebar,Female,1936-06-30
+Algeria,Zirout Youcef St 20,Skikda,Skikda,21000,Lakhdar Belloumi,Male,1958-12-29
+Algeria,Independence Ave 9,Sidi Bel Abbes,Sidi Bel Abbes,22000,Yasmina Khadra,Male,1955-01-10
+Algeria,Khemisti Mohamed 2,Blida,Blida,09000,Biyouna,Female,1952-09-13
+Algeria,El Moudjahid St 11,Chlef,Chlef,02000,Islam Slimani,Male,1988-06-18
+Algeria,Sahara Blvd 55,Tamanrasset,Tamanrasset,11000,Tinariwen,Male,1979-01-01
+Antigua and Barbuda,Market Street 10,St. John's,Saint John,AG,Viv Richards,Male,1952-03-07
+Antigua and Barbuda,Dockyard Drive 5,English Harbour,Saint Paul,AG,Jamaica Kincaid,Female,1949-05-25
+Antigua and Barbuda,Jolly Harbour Rd 22,Bolans,Saint Mary,AG,Curtly Ambrose,Male,1963-09-21
+Antigua and Barbuda,Old Parham Road 15,Parham,Saint Peter,AG,Gaston Browne,Male,1967-02-09
+Antigua and Barbuda,Long Street 8,St. John's,Saint John,AG,Heather Doram,Female,1955-01-01
+Antigua and Barbuda,Valley Road 3,Freetown,Saint Philip,AG,Andy Roberts,Male,1951-01-29
+Antigua and Barbuda,All Saints Road 12,All Saints,Saint Peter,AG,Vere Bird,Male,1910-12-09
+Antigua and Barbuda,Codrington Main Rd 7,Codrington,Barbuda,AG,Tappin,Male,1980-05-15
+Antigua and Barbuda,Friars Hill Rd 4,St. John's,Saint John,AG,Karen-Mae Hill,Female,1975-08-10
+Antigua and Barbuda,Fig Tree Drive 20,Old Road,Saint Mary,AG,Richie Richardson,Male,1962-01-12
+Antigua and Barbuda,Sir George Walter Hwy 9,Coolidge,Saint George,AG,Brenda Lee Browne,Female,1965-03-20
+Antigua and Barbuda,Fort Road 2,St. John's,Saint John,AG,Molwyn Joseph,Male,1955-11-04
+Antigua and Barbuda,Potters Main Rd 11,Potters Village,Saint George,AG,Elverton,Male,1988-02-14
+Antigua and Barbuda,Willikies Main Rd 6,Willikies,Saint Philip,AG,Gisele,Female,1992-09-08
+Antigua and Barbuda,Falmouth Hbr 55,Falmouth,Saint Paul,AG,Ridley Jacobs,Male,1967-11-26
+Austria,Karntner Strasse 10,Vienna,Vienna,1010,Wolfgang Amadeus,Male,1756-01-27
+Austria,Getreidegasse 25,Salzburg,Salzburg,5020,Maria von Trapp,Female,1905-01-26
+Austria,Herrengasse 5,Graz,Styria,8010,Arnold Schwarzenegger,Male,1947-07-30
+Austria,Landstrasse 22,Linz,Upper Austria,4020,Anton Bruckner,Male,1824-09-04
+Austria,Maria-Theresien-Strasse 15,Innsbruck,Tyrol,6020,Hermann Maier,Male,1972-12-07
+Austria,10. Oktober Strasse 8,Klagenfurt,Carinthia,9020,Udo Jurgens,Male,1934-09-30
+Austria,Kremser Landstrasse 3,St. Polten,Lower Austria,3100,Niki Lauda,Male,1949-02-22
+Austria,Bregenz Promenade 12,Bregenz,Vorarlberg,6900,Stefan Zweig,Male,1881-11-28
+Austria,Burgenland St 7,Eisenstadt,Burgenland,7000,Joseph Haydn,Male,1732-03-31
+Austria,Hauptplatz 4,Villach,Carinthia,9500,Thomas Muster,Male,1967-10-02
+Austria,Welser Strasse 20,Wels,Upper Austria,4600,Christoph Waltz,Male,1956-10-04
+Austria,Wiener Strasse 9,Dornbirn,Vorarlberg,6850,Conchita Wurst,Male,1988-11-06
+Austria,Steyrer Strasse 2,Steyr,Upper Austria,4400,Franz Schubert,Male,1797-01-31
+Austria,Badner Bahn 11,Baden,Lower Austria,2500,Hedy Lamarr,Female,1914-11-09
+Austria,Leobener Strasse 6,Leoben,Styria,8700,Elfriede Jelinek,Female,1946-10-20
+Bangladesh,Dhanmondi Road 32,Dhaka,Dhaka,1209,Sheikh Mujib,Male,1920-03-17
+Bangladesh,GEC Circle 10,Chittagong,Chittagong,4000,Dr. Yunus,Male,1940-06-28
+Bangladesh,Zinda Bazar 5,Sylhet,Sylhet,3100,Humayun Ahmed,Male,1948-11-13
+Bangladesh,Padma Garden 22,Rajshahi,Rajshahi,6000,Andrew Kishore,Male,1955-11-04
+Bangladesh,Rupatali 15,Barisal,Barisal,8200,Jibanananda Das,Male,1899-02-17
+Bangladesh,Kandirpar 8,Comilla,Chittagong,3500,Sachin Dev Burman,Male,1906-10-01
+Bangladesh,Shibbari Moar 3,Khulna,Khulna,9000,Mashrafe Mortaza,Male,1983-10-05
+Bangladesh,Payra Chattar 12,Rangpur,Rangpur,5400,Begum Rokeya,Female,1880-12-09
+Bangladesh,Chasara 7,Narayanganj,Dhaka,1400,Shamim Osman,Male,1961-02-28
+Bangladesh,Town Hall Rd 4,Mymensingh,Mymensingh,2200,Zainul Abedin,Male,1914-12-29
+Bangladesh,Cox's Bazar Beach Rd 20,Cox's Bazar,Chittagong,4700,Shakib Al Hasan,Male,1987-03-24
+Bangladesh,Sadar Road 9,Feni,Chittagong,3900,Khaleda Zia,Female,1945-08-15
+Bangladesh,College Road 2,Bogra,Rajshahi,5800,Ziaur Rahman,Male,1936-01-19
+Bangladesh,Maijdee Court 11,Noakhali,Chittagong,3800,Obaidul Quader,Male,1952-01-01
+Bangladesh,New Market 6,Jessore,Khulna,7400,Michael Madhusudan,Male,1824-01-25
+Belize,Albert Street 10,Belize City,Belize,BZ,George Price,Male,1919-01-15
+Belize,Ring Road 5,Belmopan,Cayo,BZ,Dean Barrow,Male,1951-03-02
+Belize,Front Street 22,Punta Gorda,Toledo,BZ,Julian Cho,Male,1962-04-18
+Belize,Burns Avenue 15,San Ignacio,Cayo,BZ,Said Musa,Male,1944-03-19
+Belize,Main Street 8,Orange Walk Town,Orange Walk,BZ,Johnny Briceno,Male,1960-07-17
+Belize,Barrier Reef Drive 3,San Pedro,Belize,BZ,Manuel Heredia,Male,1951-09-29
+Belize,Dangriga Main St 12,Dangriga,Stann Creek,BZ,Andy Palacio,Male,1960-12-02
+Belize,Corozal Bay Rd 7,Corozal Town,Corozal,BZ,Pablo Marin,Male,1968-01-20
+Belize,Hummingbird Hwy 4,Belmopan,Cayo,BZ,Elrington,Male,1948-05-12
+Belize,Placencia Road 20,Placencia,Stann Creek,BZ,Wendy Auxillou,Female,1975-08-14
+Belize,Santa Elena Main St 9,Santa Elena,Cayo,BZ,Rene Montero,Male,1947-11-28
+Belize,Benque Viejo Rd 2,Benque Viejo,Cayo,BZ,David Hoy,Male,1955-03-10
+Belize,Caye Caulker Main 11,Caye Caulker,Belize,BZ,Lisa Carne,Female,1970-06-05
+Belize,Independence Rd 6,Independence,Stann Creek,BZ,Rodwell Ferguson,Male,1962-09-15
+Belize,Maskall Village 55,Maskall,Belize,BZ,Edmond Castro,Male,1965-12-01
+Bolivia,El Prado 10,La Paz,La Paz,0000,Evo Morales,Male,1959-10-26
+Bolivia,Avenida San Martin 25,Santa Cruz,Santa Cruz,0000,Ruben Costas,Male,1955-10-06
+Bolivia,Calle Espana 5,Cochabamba,Cochabamba,0000,Manfred Reyes,Male,1955-02-26
+Bolivia,Plaza 25 de Mayo 22,Sucre,Chuquisaca,0000,Antonio Jose,Male,1795-02-03
+Bolivia,Calle Bolivar 15,Potosi,Potosi,0000,Simon Patino,Male,1860-06-01
+Bolivia,Avenida 6 de Agosto 8,Oruro,Oruro,0000,Juan Lechin,Male,1914-05-18
+Bolivia,Calle Sucre 3,Tarija,Tarija,0000,Victor Paz,Male,1907-10-02
+Bolivia,Avenida Pando 12,Cobija,Pando,0000,Pando,Male,1848-12-25
+Bolivia,Calle 18 de Noviembre 7,Trinidad,Beni,0000,Jeanine Anez,Female,1967-06-13
+Bolivia,Calle Comercio 4,El Alto,La Paz,0000,Soledad Chapetón,Female,1980-10-23
+Bolivia,Avenida Petrolera 20,Yacuiba,Tarija,0000,Lidia Gueiler,Female,1921-08-28
+Bolivia,Calle Murillo 9,La Paz,La Paz,0000,Jaime Escalante,Male,1930-12-31
+Bolivia,Avenida Banzer 2,Santa Cruz,Santa Cruz,0000,Ximena Herrera,Female,1979-10-05
+Bolivia,Calle Cochabamba 11,Montero,Santa Cruz,0000,Marcelo Martins,Male,1987-06-18
+Bolivia,Calle La Paz 6,Riberalta,Beni,0000,Carlos Mesa,Male,1953-08-12
+Brunei,Jalan Sultan 10,Bandar Seri Begawan,Brunei-Muara,BS8811,Hassanal Bolkiah,Male,1946-07-15
+Brunei,Jalan Maulana 5,Kuala Belait,Belait,KA1131,Wu Chun,Male,1979-10-10
+Brunei,Jalan Tengah 22,Seria,Belait,KB1133,Faiq Bolkiah,Male,1998-05-09
+Brunei,Jalan Tutong 15,Tutong,Tutong,TA1141,Maria Grace,Female,1990-02-20
+Brunei,Jalan Labu 8,Bangar,Temburong,PA1351,Prince Mateen,Male,1991-08-10
+Brunei,Simpang 3 33,Gadong,Brunei-Muara,BE1118,Liyana Yus,Female,1993-01-01
+Brunei,Jalan Muara 12,Muara,Brunei-Muara,BT1128,Shahiran,Male,1985-05-05
+Brunei,Jalan Jerudong 7,Jerudong,Brunei-Muara,BG3122,Princess Hafizah,Female,1980-03-12
+Brunei,Jalan Sungai Pandan 4,Kuala Belait,Belait,KA1931,Yura Indera,Male,1996-05-25
+Brunei,Jalan Kota Batu 20,Bandar Seri Begawan,Brunei-Muara,BD1117,Azemah Bolkiah,Female,1984-09-26
+Brunei,Jalan Berakas 9,Berakas,Brunei-Muara,BB3513,Al-Muhtadee Billah,Male,1974-02-17
+Brunei,Jalan Pandan Lima 2,Kuala Belait,Belait,KA2331,Fakhrul Razi,Male,1980-04-13
+Brunei,Kampong Ayer 11,Bandar Seri Begawan,Brunei-Muara,BA1111,Bolkiah,Male,1947-07-01
+Brunei,Jalan Lumut 6,Lumut,Belait,KC2935,Izzah,Female,1995-11-20
+Brunei,Jalan Sengkurong 55,Sengkurong,Brunei-Muara,BG1121,Mateen,Male,1991-08-10
+Cameroon,Boulevard du 20 Mai 10,Yaounde,Centre,00237,Paul Biya,Male,1933-02-13
+Cameroon,Rue Akwa 25,Douala,Littoral,00237,Samuel Eto'o,Male,1981-03-10
+Cameroon,Avenue Kennedy 5,Yaounde,Centre,00237,Roger Milla,Male,1952-05-20
+Cameroon,Route de Bamenda 22,Bamenda,North West,00237,John Fru Ndi,Male,1941-07-07
+Cameroon,Rue de la Republique 15,Bafoussam,West,00237,Pascal Siakam,Male,1994-04-02
+Cameroon,Avenue des Banques 8,Garoua,North,00237,Issa Hayatou,Male,1946-08-09
+Cameroon,Boulevard Maritime 3,Kribi,South,00237,Charlotte Dipanda,Female,1985-07-18
+Cameroon,Rue du Marche 12,Maroua,Far North,00237,Ahmadou Ahidjo,Male,1924-08-24
+Cameroon,Place des Fetes 7,Buea,South West,00237,Patrick Mboma,Male,1970-11-15
+Cameroon,Route de Ngaoundere 4,Ngaoundere,Adamawa,00237,Joel Embiid,Male,1994-03-16
+Cameroon,Rue Principale 20,Ebolowa,South,00237,Rigobert Song,Male,1976-07-01
+Cameroon,Avenue de l'Independance 9,Bertoua,East,00237,Manu Dibango,Male,1933-12-12
+Cameroon,Rue de l'Aeroport 2,Douala,Littoral,00237,Francis Ngannou,Male,1986-09-05
+Cameroon,Quartier Bastos 11,Yaounde,Centre,00237,Chantal Biya,Female,1970-12-04
+Cameroon,Route de Foumban 6,Foumban,West,00237,Ibrahim Njoya,Male,1860-01-01
+Central African Republic,Avenue Boganda 10,Bangui,Bangui,00236,Faustin Touadera,Male,1957-04-21
+Central African Republic,Rue des Missions 5,Berberati,Mambere-Kadei,00236,Bokassa,Male,1921-02-22
+Central African Republic,Route de Bouar 22,Bouar,Nana-Mambere,00236,Catherine Samba,Female,1954-06-26
+Central African Republic,Place de la Republique 15,Bambari,Ouaka,00236,Andre Kolingba,Male,1936-08-12
+Central African Republic,Avenue de l'Oubangui 8,Bangui,Bangui,00236,Ange-Felix Patasse,Male,1937-01-25
+Central African Republic,Rue du Marche 3,Bossangoa,Ouham,00236,Francois Bozize,Male,1946-10-14
+Central African Republic,Route Nationale 1 12,Carnot,Mambere-Kadei,00236,Michel Djotodia,Male,1949-01-01
+Central African Republic,Avenue de la Liberte 7,Bangassou,Mbomou,00236,Nicolas Tiangaye,Male,1956-09-13
+Central African Republic,Rue Principale 4,Bria,Haute-Kotto,00236,Mahamat Kamoun,Male,1961-11-13
+Central African Republic,Boulevard De Gaulle 20,Bangui,Bangui,00236,Abel Goumba,Male,1926-09-18
+Central African Republic,Route de Sibut 9,Sibut,Kemo,00236,Simplice Sarandji,Male,1955-04-04
+Central African Republic,Rue de l'Ecole 2,Mbaiki,Lobaye,00236,David Dacko,Male,1930-03-24
+Central African Republic,Avenue des Martyrs 11,Bangui,Bangui,00236,Elisabeth Domitien,Female,1925-01-01
+Central African Republic,Route de Nola 6,Nola,Sangha-Mbaere,00236,Henri Marie Dondra,Male,1966-08-14
+Central African Republic,Place de l'Independance 55,Kaga-Bandoro,Nana-Grebizi,00236,Firmin Ngrebada,Male,1968-05-24
+Congo (DRC),Boulevard du 30 Juin 10,Kinshasa,Kinshasa,00243,Patrice Lumumba,Male,1925-07-02
+Congo (DRC),Avenue de la Paix 25,Lubumbashi,Haut-Katanga,00243,Moise Katumbi,Male,1964-12-28
+Congo (DRC),Route de Matadi 5,Matadi,Kongo Central,00243,Joseph Kabila,Male,1971-06-04
+Congo (DRC),Avenue Patrice Lumumba 22,Goma,North Kivu,00243,Fally Ipupa,Male,1977-12-14
+Congo (DRC),Boulevard Kisangani 15,Kisangani,Tshopo,00243,Etienne Tshisekedi,Male,1932-12-14
+Congo (DRC),Rue du Commerce 8,Bukavu,South Kivu,00243,Denis Mukwege,Male,1955-03-01
+Congo (DRC),Avenue Kasa-Vubu 3,Kananga,Kasai-Central,00243,Felix Tshisekedi,Male,1963-06-13
+Congo (DRC),Route de Mbuji-Mayi 12,Mbuji-Mayi,Kasai-Oriental,00243,Papa Wemba,Male,1949-06-14
+Congo (DRC),Avenue Industrielle 7,Likasi,Haut-Katanga,00243,Koffi Olomide,Male,1956-07-13
+Congo (DRC),Boulevard Mobutu 4,Mbandaka,Equateur,00243,Mobutu Sese Seko,Male,1930-10-14
+Congo (DRC),Rue de l'Aeroport 20,Kolwezi,Lualaba,00243,Dikembe Mutombo,Male,1966-06-25
+Congo (DRC),Avenue de la Gare 9,Kindu,Maniema,00243,Maitre Gims,Male,1986-05-06
+Congo (DRC),Route de Bandundu 2,Bandundu,Kwilu,00243,Werrason,Male,1965-12-25
+Congo (DRC),Place de l'Independance 11,Kikwit,Kwilu,00243,Franco Luambo,Male,1938-07-06
+Congo (DRC),Avenue du Fleuve 6,Boma,Kongo Central,00243,Tabu Ley Rochereau,Male,1940-11-13
+Cuba,Malecon 10,Havana,Havana,10400,Fidel Castro,Male,1926-08-13
+Cuba,Calle Enramadas 25,Santiago de Cuba,Santiago de Cuba,90100,Celia Cruz,Female,1925-10-21
+Cuba,Paseo del Prado 5,Cienfuegos,Cienfuegos,55100,Benny More,Male,1919-08-24
+Cuba,Calle 30 22,Varadero,Matanzas,42200,Gloria Estefan,Female,1957-09-01
+Cuba,Calle Maceo 15,Camaguey,Camaguey,70100,Nicolas Guillen,Male,1902-07-10
+Cuba,Calle Independencia 8,Holguin,Holguin,80100,Reinaldo Arenas,Male,1943-07-16
+Cuba,Calle Marta Abreu 3,Santa Clara,Villa Clara,50100,Che Guevara,Male,1928-06-14
+Cuba,Calle Milanés 12,Matanzas,Matanzas,40100,Jose Marti,Male,1853-01-28
+Cuba,Avenue 1 7,Trinidad,Sancti Spiritus,62600,Alicia Alonso,Female,1920-12-21
+Cuba,Calle Real 4,Baracoa,Guantanamo,97310,Teofilo Stevenson,Male,1952-03-29
+Cuba,Calle 26 20,Pinar del Rio,Pinar del Rio,20100,Compay Segundo,Male,1907-11-18
+Cuba,Calle 5 9,Bayamo,Granma,85100,Carlos Manuel,Male,1819-04-18
+Cuba,Calle 40 2,Nueva Gerona,Isla de la Juventud,25100,Javier Sotomayor,Male,1967-10-13
+Cuba,Calle 11 11,Sancti Spiritus,Sancti Spiritus,60100,Omara Portuondo,Female,1930-10-29
+Cuba,Calle 18 6,Las Tunas,Las Tunas,75100,Yoani Sanchez,Female,1975-09-04
+Djibouti,Boulevard de la Republique 10,Djibouti City,Djibouti,00000,Ismail Omar Guelleh,Male,1947-11-27
+Djibouti,Rue de Venise 5,Ali Sabieh,Ali Sabieh,00000,Hassan Gouled Aptidon,Male,1916-10-15
+Djibouti,Avenue 27 Juin 22,Tadjoura,Tadjoura,00000,Dileita Mohamed Dileita,Male,1958-03-12
+Djibouti,Rue du Marche 15,Dikhil,Dikhil,00000,Abdoulkader Kamil Mohamed,Male,1951-07-01
+Djibouti,Route de l'Aeroport 8,Obock,Obock,00000,Aicha Bogoreh,Female,1979-05-20
+Djibouti,Place Menelik 3,Djibouti City,Djibouti,00000,Mumin Gala,Male,1986-04-06
+Djibouti,Rue de Paris 12,Arta,Arta,00000,Zourah Ali,Female,1994-11-23
+Djibouti,Avenue Nasser 7,Balbala,Djibouti,00000,Ahmed Salah,Male,1956-12-31
+Djibouti,Route Nationale 1 4,Wea,Arta,00000,Ayanleh Souleiman,Male,1992-12-03
+Djibouti,Rue des Palmiers 20,Holhol,Ali Sabieh,00000,Abdi Waiss,Male,1989-07-05
+Djibouti,Avenue Georges Clemenceau 9,Djibouti City,Djibouti,00000,Kadra Ahmed Hassan,Female,1973-04-28
+Djibouti,Rue du Port 2,Doraleh,Djibouti,00000,Youssouf Batardon,Male,1995-02-15
+Djibouti,Route de Randa 11,Randa,Tadjoura,00000,Fatouma Toure,Female,1985-09-10
+Djibouti,Rue de l'Hopital 6,Yoboki,Dikhil,00000,Mohamed Ali,Male,1980-01-20
+Djibouti,Place Lagarde 55,Djibouti City,Djibouti,00000,Hasna Barkat Daoud,Female,1982-06-15
+Egypt,Tahrir Square 10,Cairo,Cairo,11511,Naguib Mahfouz,Male,1911-12-11
+Egypt,Corniche Road 25,Alexandria,Alexandria,21500,Omar Sharif,Male,1932-04-10
+Egypt,Pyramids Road 5,Giza,Giza,12511,Mohamed Salah,Male,1992-06-15
+Egypt,Karnak Temple Rd 22,Luxor,Luxor,85111,Umm Kulthum,Female,1898-05-04
+Egypt,Aswan Corniche 15,Aswan,Aswan,81111,Anwar Sadat,Male,1918-12-25
+Egypt,Sheraton Road 8,Hurghada,Red Sea,84511,Ahmed Zewail,Male,1946-02-26
+Egypt,Peace Road 3,Sharm El Sheikh,South Sinai,46619,Amr Diab,Male,1961-10-11
+Egypt,Suez Canal Rd 12,Port Said,Port Said,42511,Gamal Abdel Nasser,Male,1918-01-15
+Egypt,El Gomhoureya St 7,Mansoura,Dakahlia,35511,Adel Imam,Male,1940-05-17
+Egypt,Nile Street 4,Tanta,Gharbia,31111,Taha Hussein,Male,1889-11-15
+Egypt,23 July Street 20,Ismailia,Ismailia,41511,Dalida,Female,1933-01-17
+Egypt,El Bahr St 9,Minya,Minya,61111,Suzanne Mubarak,Female,1941-02-28
+Egypt,Saad Zaghloul St 2,Assiut,Assiut,71111,Shenouda III,Male,1923-08-03
+Egypt,Fayoum Road 11,Fayoum,Fayoum,63511,Youssef Chahine,Male,1926-01-25
+Egypt,Mehalla Main Rd 6,Mahalla,Gharbia,31911,Mohamed ElBaradei,Male,1942-06-17
+Fiji,Victoria Parade 10,Suva,Central,00679,Frank Bainimarama,Male,1954-04-27
+Fiji,Main Street 5,Nadi,Western,00679,Vijay Singh,Male,1963-02-22
+Fiji,Vitogo Parade 22,Lautoka,Western,00679,Laisenia Qarase,Male,1941-02-04
+Fiji,Naseakula Road 15,Labasa,Northern,00679,Sitiveni Rabuka,Male,1948-09-13
+Fiji,Queens Road 8,Sigatoka,Western,00679,Roy Krishna,Male,1987-08-30
+Fiji,Kings Road 3,Ba,Western,00679,Mahendra Chaudhry,Male,1942-02-09
+Fiji,Hibiscus Highway 12,Savusavu,Northern,00679,Jerry Tuwai,Male,1989-03-23
+Fiji,Main Street 7,Nausori,Central,00679,Waisale Serevi,Male,1968-05-20
+Fiji,Levuka Main Rd 4,Levuka,Eastern,00679,George Speight,Male,1957-01-01
+Fiji,Navua Main Rd 20,Navua,Central,00679,Vilimaina Davu,Female,1977-01-15
+Fiji,Tavua Main Rd 9,Tavua,Western,00679,Iliesa Delana,Male,1984-12-02
+Fiji,Rakiraki Main Rd 2,Rakiraki,Western,00679,Josua Tuisova,Male,1994-02-04
+Fiji,Coral Coast Rd 11,Korolevu,Western,00679,Nalaga,Male,1986-05-22
+Fiji,Pacific Harbour Dr 6,Pacific Harbour,Central,00679,Ratu Epeli Nailatikau,Male,1941-07-05
+Fiji,Denarau Drive 55,Denarau,Western,00679,Semi Radradra,Male,1992-06-13
+Georgia,Rustaveli Avenue 10,Tbilisi,Tbilisi,0108,Shota Rustaveli,Male,1172-01-01
+Georgia,Paliashvili Street 25,Batumi,Adjara,6010,Khatia Buniatishvili,Female,1987-06-21
+Georgia,Agmashenebeli Ave 5,Kutaisi,Imereti,4600,Katie Melua,Female,1984-09-16
+Georgia,Stalin Avenue 22,Gori,Shida Kartli,1400,Joseph Stalin,Male,1878-12-18
+Georgia,Kostava Street 15,Rustavi,Kvemo Kartli,3700,Zaza Pachulia,Male,1984-02-10
+Georgia,Chavchavadze St 8,Zugdidi,Samegrelo,2100,Nona Gaprindashvili,Female,1941-05-03
+Georgia,Rustaveli St 3,Poti,Samegrelo,4400,Nana Alexandria,Female,1949-10-13
+Georgia,Robakidze St 12,Sokhumi,Abkhazia,6600,Bagrat III,Male,0960-01-01
+Georgia,Erekle II St 7,Telavi,Kakheti,2200,Kakha Kaladze,Male,1978-02-27
+Georgia,Gamsakhurdia St 4,Kobuleti,Adjara,6200,Nino Katamadze,Female,1972-08-21
+Georgia,9 April St 20,Akhaltsikhe,Samtskhe-Javakheti,0800,Tamara of Georgia,Female,1160-01-01
+Georgia,Vazha-Pshavela St 9,Ozurgeti,Guria,3500,Khvicha Kvaratskhelia,Male,2001-02-12
+Georgia,Tsereteli St 2,Zestaponi,Imereti,2000,Boris Akunin,Male,1956-05-20
+Georgia,Lomouri St 11,Tskhinvali,South Ossetia,1000,Valeri Meladze,Male,1965-06-23
+Georgia,Borjomi Park Rd 6,Borjomi,Samtskhe-Javakheti,1200,Anita Rachvelishvili,Female,1984-06-28
+Hungary,Andrassy ut 10,Budapest,Budapest,1061,Franz Liszt,Male,1811-10-22
+Hungary,Kossuth Lajos utca 25,Debrecen,Hajdu-Bihar,4024,Bela Bartok,Male,1881-03-25
+Hungary,Szechenyi ter 5,Szeged,Csongrad,6720,Albert Szent-Gyorgyi,Male,1893-09-16
+Hungary,Jokai Mor utca 22,Miskolc,Borsod-Abauj-Zemplen,3525,Zsa Zsa Gabor,Female,1917-02-06
+Hungary,Kiraly utca 15,Pecs,Baranya,7621,Victor Vasarely,Male,1906-04-09
+Hungary,Baross Gabor ut 8,Gyor,Gyor-Moson-Sopron,9021,Ferenc Puskas,Male,1927-04-01
+Hungary,Fo ter 3,Szombathely,Vas,9700,Harry Houdini,Male,1874-03-24
+Hungary,Dob utca 12,Budapest,Budapest,1074,Erno Rubik,Male,1944-07-13
+Hungary,Petofi Sandor utca 7,Kecskemet,Bacs-Kiskun,6000,Zoltan Kodaly,Male,1882-12-16
+Hungary,Vorosmarty ter 4,Szekesfehervar,Fejer,8000,Viktor Orban,Male,1963-05-31
+Hungary,Rakoczi ut 20,Nyiregyhaza,Szabolcs-Szatmar-Bereg,4400,Barbara Palvin,Female,1993-10-08
+Hungary,Klapka Gyorgy ut 9,Eger,Heves,3300,Geza Gardonyi,Male,1863-08-03
+Hungary,Csap utca 2,Veszprem,Veszprem,8200,Katalin Kariko,Female,1955-01-17
+Hungary,Varoshaz ter 11,Sopron,Gyor-Moson-Sopron,9400,Imre Kertesz,Male,1929-11-09
+Hungary,Balaton utca 6,Siofok,Somogy,8600,Emmerich Kalman,Male,1882-10-24
+Iran,Valiasr Street 10,Tehran,Tehran,19395,Ruhollah Khomeini,Male,1902-09-24
+Iran,Imam Reza Street 25,Mashhad,Razavi Khorasan,91375,Ali Khamenei,Male,1939-07-17
+Iran,Chahar Bagh Ave 5,Isfahan,Isfahan,81465,Mohammad Khatami,Male,1943-10-14
+Iran,Zand Street 22,Shiraz,Fars,71365,Hafez,Male,1315-01-01
+Iran,Eram Street 15,Tabriz,East Azerbaijan,51385,Sattar Khan,Male,1866-10-20
+Iran,Modarres Street 8,Kermanshah,Kermanshah,67145,Shahram Nazeri,Male,1950-02-18
+Iran,Salman Farsi St 3,Ahvaz,Khuzestan,61335,Shirin Ebadi,Female,1947-06-21
+Iran,Safaiyeh Street 12,Qom,Qom,37135,Hassan Rouhani,Male,1948-11-12
+Iran,Ganjalikhan Sq 7,Kerman,Kerman,76135,Qasem Soleimani,Male,1957-03-11
+Iran,Beheshti Street 4,Rasht,Gilan,41335,Mirza Kuchik Khan,Male,1880-01-01
+Iran,Khayyam Street 20,Nishapur,Razavi Khorasan,93135,Omar Khayyam,Male,1048-05-18
+Iran,Bu-Ali Sina St 9,Hamadan,Hamadan,65135,Avicenna,Male,0980-08-22
+Iran,Khomeini Street 2,Yazd,Yazd,89135,Mohammad Yazdi,Male,1931-07-02
+Iran,Keshavarz Blvd 11,Tehran,Tehran,14155,Abbas Kiarostami,Male,1940-06-22
+Iran,Takhti Street 6,Abadan,Khuzestan,63135,Ebrahim Hatamikia,Male,1961-09-23
+Japan,Chuo-dori 10,Tokyo,Tokyo,104-0061,Shinzo Abe,Male,1954-09-21
+Japan,Midosuji 25,Osaka,Osaka,542-0086,Naomi Osaka,Female,1997-10-16
+Japan,Shijo-dori 5,Kyoto,Kyoto,600-8001,Haruki Murakami,Male,1949-01-12
+Japan,Heiwa-dori 22,Sapporo,Hokkaido,060-0001,Hayao Miyazaki,Male,1941-01-05
+Japan,Watanabe-dori 15,Fukuoka,Fukuoka,810-0004,Ayumi Hamasaki,Female,1978-10-02
+Japan,Sakae 8,Nagoya,Aichi,460-0008,Ichiro Suzuki,Male,1973-10-22
+Japan,Bashamichi 3,Yokohama,Kanagawa,231-0007,Akira Kurosawa,Male,1910-03-23
+Japan,Flower Road 12,Kobe,Hyogo,650-0021,Shinji Kagawa,Male,1989-03-17
+Japan,Kokusai-dori 7,Naha,Okinawa,900-0014,Namie Amuro,Female,1977-09-20
+Japan,Aoba-dori 4,Sendai,Miyagi,980-0021,Yuzuru Hanyu,Male,1994-12-07
+Japan,Peace Blvd 20,Hiroshima,Hiroshima,730-0051,Fumio Kishida,Male,1957-07-29
+Japan,Higashi-Odor 9,Niigata,Niigata,950-0087,Ken Watanabe,Male,1959-10-21
+Japan,Chuo-dori 2,Takamatsu,Kagawa,760-0029,Yoko Ono,Female,1933-02-18
+Japan,Ekimae-dori 11,Kanazawa,Ishikawa,920-0853,Hideki Matsui,Male,1974-06-12
+Japan,Chuou-dori 6,Kagoshima,Kagoshima,892-0842,Saigo Takamori,Male,1828-01-23
+Lithuania,Gedimino Avenue 10,Vilnius,Vilnius,LT-01103,Dalia Grybauskaite,Female,1956-03-01
+Lithuania,Laisves Aleja 25,Kaunas,Kaunas,LT-44309,Arvydas Sabonis,Male,1964-12-19
+Lithuania,H. Manto Street 5,Klaipeda,Klaipeda,LT-92234,Gitanas Nauseda,Male,1964-05-19
+Lithuania,Vilniaus Street 22,Siauliai,Siauliai,LT-76285,Jonas Valanciunas,Male,1992-05-06
+Lithuania,J. Basanaviciaus St 15,Panevezys,Panevezys,LT-35183,Donatas Banionis,Male,1924-04-28
+Lithuania,Vytauto Street 8,Alytus,Alytus,LT-62151,Violeta Urmana,Female,1961-08-19
+Lithuania,Basanaviciaus St 3,Palanga,Klaipeda,LT-00135,Mikalojus Ciurlionis,Male,1875-09-22
+Lithuania,Tilzes Street 12,Marijampole,Marijampole,LT-68105,Ruta Meilutyte,Female,1997-03-19
+Lithuania,Gedimino St 7,Taurage,Taurage,LT-72210,Sarunas Jasikevicius,Male,1976-03-05
+Lithuania,Vytauto St 4,Telsiai,Telsiai,LT-87133,Rolandas Paksas,Male,1956-06-10
+Lithuania,Basanaviciaus St 20,Utena,Utena,LT-28241,Simona Krupeckaite,Female,1982-12-13
+Lithuania,J. Biliuno St 9,Anyksciai,Utena,LT-29111,Antanas Baranauskas,Male,1835-01-17
+Lithuania,Kudirkos St 2,Druskininkai,Alytus,LT-66120,Jacques Lipchitz,Male,1891-08-22
+Lithuania,Vytauto St 11,Birzai,Panevezys,LT-41143,Zydrunas Savickas,Male,1975-07-15
+Lithuania,Respublikos St 6,Kedainiai,Kaunas,LT-57177,Czeslaw Milosz,Male,1911-06-30
+Montenegro,Bulevar Svetog Petra 10,Podgorica,Podgorica,81000,Milo Djukanovic,Male,1962-02-15
+Montenegro,Njegoseva 25,Cetinje,Cetinje,81250,Petar II Njegos,Male,1813-11-13
+Montenegro,Mediteranska 5,Budva,Budva,85310,Stefan Savic,Male,1991-01-08
+Montenegro,Marsala Tita 22,Bar,Bar,85000,Mirko Vucinic,Male,1983-10-01
+Montenegro,Trg od Oruzja 15,Kotor,Kotor,85330,Stevan Jovetic,Male,1989-11-02
+Montenegro,Slobode Street 8,Niksic,Niksic,81400,Andrija Milosevic,Male,1978-08-06
+Montenegro,Setaliste Pet Danica 3,Herceg Novi,Herceg Novi,85340,Dejan Savicevic,Male,1966-09-15
+Montenegro,29. Novembar 12,Tivat,Tivat,85320,Vlado Georgiev,Male,1976-06-06
+Montenegro,Hafiz Ali Ulqinaku 7,Ulcinj,Ulcinj,85360,Dritan Abazovic,Male,1985-12-25
+Montenegro,Bulevar Mira 4,Pljevlja,Pljevlja,84210,Predrag Mijatovic,Male,1969-01-19
+Montenegro,Ivana Milutinovica 20,Berane,Berane,84300,Dragoljub Djuricic,Male,1953-02-10
+Montenegro,3. Sandzacke 9,Bijelo Polje,Bijelo Polje,84000,Nikola Pekovic,Male,1986-01-03
+Montenegro,Baja Pivljanina 2,Pluzine,Pluzine,81435,Zdravko Krivokapic,Male,1958-09-02
+Montenegro,Mojkovacke Bitke 11,Mojkovac,Mojkovac,84205,Dusko Markovic,Male,1958-07-06
+Montenegro,Narodnih Heroja 6,Zabljak,Zabljak,84220,Jelena Skerovic,Female,1980-12-23
+Nigeria,Broad Street 10,Lagos,Lagos,100221,Chinua Achebe,Male,1930-11-16
+Nigeria,Herbert Macaulay Way 25,Abuja,FCT,900001,Muhammadu Buhari,Male,1942-12-17
+Nigeria,New Market Rd 5,Onitsha,Anambra,430261,Nnamdi Azikiwe,Male,1904-11-16
+Nigeria,Murtala Mohammed Way 22,Kano,Kano,700213,Aliko Dangote,Male,1957-04-10
+Nigeria,Obafemi Awolowo Way 15,Ibadan,Oyo,200212,Wole Soyinka,Male,1934-07-13
+Nigeria,Aba Road 8,Port Harcourt,Rivers,500272,Goodluck Jonathan,Male,1957-11-20
+Nigeria,Ahmadu Bello Way 3,Kaduna,Kaduna,800212,Nasir El-Rufai,Male,1960-02-16
+Nigeria,Mission Road 12,Benin City,Edo,300251,Victor Osimhen,Male,1998-12-29
+Nigeria,Wetheral Road 7,Owerri,Imo,460211,Chioma Ajunwa,Female,1970-12-25
+Nigeria,Bauchi Road 4,Jos,Plateau,930212,Mikel Obi,Male,1987-04-22
+Nigeria,Ikot Ekpene Rd 20,Uyo,Akwa Ibom,520211,Vincent Enyeama,Male,1982-08-29
+Nigeria,Shehu Laminu Way 9,Maiduguri,Borno,600214,Abba Kyari,Male,1952-09-23
+Nigeria,Okpara Avenue 2,Enugu,Enugu,400211,Jay-Jay Okocha,Male,1973-08-14
+Nigeria,Emir Yahaya Rd 11,Sokoto,Sokoto,840212,Shehu Shagari,Male,1925-02-25
+Nigeria,Sapele Road 6,Warri,Delta,332213,Ngozi Okonjo-Iweala,Female,1954-06-13
+Poland,Nowy Swiat 10,Warsaw,Masovian,00-042,Frederic Chopin,Male,1810-03-01
+Poland,Rynek Glowny 25,Krakow,Lesser Poland,31-042,John Paul II,Male,1920-05-18
+Poland,Piotrkowska 5,Lodz,Lodz,90-006,Wladyslaw Reymont,Male,1867-05-07
+Poland,Dlugi Targ 22,Gdansk,Pomerania,80-831,Lech Walesa,Male,1943-09-29
+Poland,Swidnicka 15,Wroclaw,Lower Silesian,50-067,Olga Tokarczuk,Female,1962-01-29
+Poland,Swiety Marcin 8,Poznan,Greater Poland,61-807,Robert Lewandowski,Male,1988-08-21
+Poland,Krakowskie Przedmiescie 3,Lublin,Lublin,20-002,Maria Curie,Female,1867-11-07
+Poland,Waly Chrobrego 12,Szczecin,West Pomerania,70-502,Catherine the Great,Female,1729-05-02
+Poland,Gdanska 7,Bydgoszcz,Kuyavian-Pomeranian,85-005,Zbigniew Boniek,Male,1956-03-03
+Poland,Lipowa 4,Bialystok,Podlaskie,15-427,Ludwik Zamenhof,Male,1859-12-15
+Poland,3 Maja 20,Katowice,Silesian,40-096,Wojciech Kilar,Male,1932-07-17
+Poland,Najswietszej Marii Panny 9,Czestochowa,Silesian,42-202,Jakub Blaszczykowski,Male,1985-12-14
+Poland,Sienkiewicza 2,Kielce,Swietokrzyskie,25-001,Stefan Zeromski,Male,1864-10-14
+Poland,Kosciuszki 11,Rzeszow,Subcarpathian,35-030,Ignacy Lukasiewicz,Male,1822-03-08
+Poland,Szeroka 6,Torun,Kuyavian-Pomeranian,87-100,Nicolaus Copernicus,Male,1473-02-19
+Russia,Tverskaya Street 10,Moscow,Moscow,125009,Vladimir Putin,Male,1952-10-07
+Russia,Nevsky Prospect 25,Saint Petersburg,Saint Petersburg,191186,Peter the Great,Male,1672-06-09
+Russia,Krasny Avenue 5,Novosibirsk,Novosibirsk,630099,Alexander Karelin,Male,1967-09-19
+Russia,Lenin Street 22,Yekaterinburg,Sverdlovsk,620014,Boris Yeltsin,Male,1931-02-01
+Russia,Bauman Street 15,Kazan,Tatarstan,420111,Rudolf Nureyev,Male,1938-03-17
+Russia,Bolshaya Pokrovskaya 8,Nizhny Novgorod,Nizhny Novgorod,603005,Maxim Gorky,Male,1868-03-28
+Russia,Kirova Street 3,Chelyabinsk,Chelyabinsk,454000,Evgeni Malkin,Male,1986-07-31
+Russia,Leningradskaya St 12,Samara,Samara,443020,Dmitry Shostakovich,Male,1906-09-25
+Russia,Irtyshskaya Naberezhnaya 7,Omsk,Omsk,644020,Fyodor Dostoevsky,Male,1821-11-11
+Russia,Sadovaya Street 4,Rostov-on-Don,Rostov,344002,Anton Chekhov,Male,1860-01-29
+Russia,Prospekt Oktyabrya 20,Ufa,Bashkortostan,450000,Daniil Kvyat,Male,1994-04-26
+Russia,Mira Avenue 9,Krasnoyarsk,Krasnoyarsk,660049,Dmitri Hvorostovsky,Male,1962-10-16
+Russia,Petrovskaya St 2,Perm,Perm,614000,Sergei Diaghilev,Male,1872-03-31
+Russia,Lenin Avenue 11,Volgograd,Volgograd,400131,Yelena Isinbayeva,Female,1982-06-03
+Russia,Karl Marx St 6,Voronezh,Voronezh,394036,Ivan Bunin,Male,1870-10-22
+Slovakia,Obchodna 10,Bratislava,Bratislava,811 06,Peter Sagan,Male,1990-01-26
+Slovakia,Hlavna 25,Kosice,Kosice,040 01,Martina Hingis,Female,1980-09-30
+Slovakia,Hlinkovo namestie 5,Zilina,Zilina,010 01,Marek Hamsik,Male,1987-07-27
+Slovakia,Namestie SNP 22,Banska Bystrica,Banska Bystrica,974 01,Anastasiya Kuzmina,Female,1984-08-28
+Slovakia,Stefanikova 15,Nitra,Nitra,949 01,Miroslav Satan,Male,1974-10-22
+Slovakia,Hlavna 8,Presov,Presov,080 01,Katarina Knechtova,Female,1981-03-14
+Slovakia,Trojanovo namestie 3,Trencin,Trencin,911 01,Marian Gaborik,Male,1982-02-14
+Slovakia,Hlavna 12,Trnava,Trnava,917 01,Dominika Cibulkova,Female,1989-05-06
+Slovakia,Kovacska 7,Martin,Zilina,036 01,Zdeno Chara,Male,1977-03-18
+Slovakia,Andreja Hlinku 4,Ruzomberok,Zilina,034 01,Petra Vlhova,Female,1995-06-13
+Slovakia,Namestie slobody 20,Prievidza,Trencin,971 01,Vladimir Meciar,Male,1942-07-26
+Slovakia,Masarykova 9,Michalovce,Kosice,071 01,Aurelio Kiska,Male,1963-02-02
+Slovakia,Namestie M. R. Stefanika 2,Topolcany,Nitra,955 01,Robert Fico,Male,1964-09-15
+Slovakia,Kupecka 11,Piestany,Trnava,921 01,Martina Moravcova,Female,1976-01-16
+Slovakia,Namestie sv. Egidia 6,Poprad,Presov,058 01,Daniela Hantuchova,Female,1983-04-23
+Spain,Gran Via 10,Madrid,Madrid,28013,Rafael Nadal,Male,1986-06-03
+Spain,La Rambla 25,Barcelona,Catalonia,08002,Antoni Gaudi,Male,1852-06-25
+Spain,Calle Colon 5,Valencia,Valencia,46004,Santiago Calatrava,Male,1951-07-28
+Spain,Avenida de la Constitucion 22,Seville,Andalusia,41004,Diego Velazquez,Male,1599-06-06
+Spain,Gran Via de Don Diego 15,Bilbao,Basque Country,48001,Unamuno,Male,1864-09-29
+Spain,Calle Larios 8,Malaga,Andalusia,29005,Pablo Picasso,Male,1881-10-25
+Spain,Paseo de la Independencia 3,Zaragoza,Aragon,50001,Francisco Goya,Male,1746-03-30
+Spain,Calle Mayor 12,Murcia,Murcia,30006,Alejandro Valverde,Male,1980-04-25
+Spain,Paseo de Mallorca 7,Palma,Balearic Islands,07011,Jorge Lorenzo,Male,1987-05-04
+Spain,Calle Triana 4,Las Palmas,Canary Islands,35002,Javier Bardem,Male,1969-03-01
+Spain,Calle Uria 20,Oviedo,Asturias,33003,Fernando Alonso,Male,1981-07-29
+Spain,Avenida Libertad 9,San Sebastian,Basque Country,20004,Xabi Alonso,Male,1981-11-25
+Spain,Plaza Mayor 2,Salamanca,Castile and Leon,37002,Vicente del Bosque,Male,1950-12-23
+Spain,Rua do Vilar 11,Santiago de Compostela,Galicia,15705,Rosalia de Castro,Female,1837-02-24
+Spain,Calle Recogidas 6,Granada,Andalusia,18002,Federico Garcia Lorca,Male,1898-06-05
+Thailand,Khao San Road 10,Bangkok,Bangkok,10200,Tony Jaa,Male,1976-02-05
+Thailand,Nimmanhemin Road 25,Chiang Mai,Chiang Mai,50200,Yingluck Shinawatra,Female,1967-06-21
+Thailand,Beach Road 5,Pattaya,Chonburi,20150,Paradorn Srichaphan,Male,1979-06-14
+Thailand,Bangla Road 22,Phuket,Phuket,83150,Tata Young,Female,1980-12-14
+Thailand,Mittraphap Road 15,Khon Kaen,Khon Kaen,40000,Nadech Kugimiya,Male,1991-12-17
+Thailand,Phetkasem Road 8,Hat Yai,Songkhla,90110,Chokchai,Male,1985-05-15
+Thailand,Suranari Road 3,Nakhon Ratchasima,Nakhon Ratchasima,30000,Lisa Manoban,Female,1997-03-27
+Thailand,Nipat Uthit 12,Songkhla,Songkhla,90000,Prem Tinsulanonda,Male,1920-08-26
+Thailand,Udon Dutsadi Rd 7,Udon Thani,Udon Thani,41000,Mike D. Angelo,Male,1989-12-19
+Thailand,Sukhunvit Road 4,Rayong,Rayong,21000,Sunthorn Phu,Male,1786-06-26
+Thailand,Phahonyothin Road 20,Chiang Rai,Chiang Rai,57000,Thawan Duchanee,Male,1939-09-27
+Thailand,Vichayen Road 9,Lopburi,Lopburi,15000,Buakaw Banchamek,Male,1982-05-08
+Thailand,Na Mueang Road 2,Surat Thani,Surat Thani,84000,Chakrit Yamnam,Male,1978-06-25
+Thailand,Rojana Road 11,Ayutthaya,Ayutthaya,13000,Bhumibol Adulyadej,Male,1927-12-05
+Thailand,Dumalalai Road 6,Buriram,Buriram,31000,Newin Chidchob,Male,1958-10-04
+United Arab Emirates,Sheikh Zayed Road 10,Dubai,Dubai,00000,Mohammed bin Rashid,Male,1949-07-15
+United Arab Emirates,Corniche Road 25,Abu Dhabi,Abu Dhabi,00000,Khalifa bin Zayed,Male,1948-09-07
+United Arab Emirates,Al Qasimi Street 5,Sharjah,Sharjah,00000,Sultan bin Muhammad,Male,1939-07-02
+United Arab Emirates,Sheikh Humaid Bin Rashid 22,Ajman,Ajman,00000,Humaid bin Rashid,Male,1931-01-01
+United Arab Emirates,Al Manara Road 15,Fujairah,Fujairah,00000,Hamad bin Mohammed,Male,1948-09-25
+United Arab Emirates,Al Muntazir Road 8,Ras Al Khaimah,Ras Al Khaimah,00000,Saud bin Saqr,Male,1956-02-10
+United Arab Emirates,King Faisal Street 3,Umm Al Quwain,Umm Al Quwain,00000,Saud bin Rashid,Male,1952-10-01
+United Arab Emirates,Jumeirah Beach Rd 12,Dubai,Dubai,00000,Ahlam Al Shamsi,Female,1969-02-13
+United Arab Emirates,Hamdan Street 7,Abu Dhabi,Abu Dhabi,00000,Hussain Al Jassmi,Male,1979-08-25
+United Arab Emirates,Al Wahda Street 4,Sharjah,Sharjah,00000,Balqees Fathi,Female,1988-10-20
+United Arab Emirates,Khalifa Street 20,Al Ain,Abu Dhabi,00000,Omar Abdulrahman,Male,1991-09-20
+United Arab Emirates,Al Maktoum Road 9,Dubai,Dubai,00000,Majid Al Futtaim,Male,1930-01-01
+United Arab Emirates,Airport Road 2,Abu Dhabi,Abu Dhabi,00000,Lubna Al Qasimi,Female,1962-02-04
+United Arab Emirates,Al Khan Street 11,Sharjah,Sharjah,00000,Sultan Al Jaber,Male,1973-08-31
+United Arab Emirates,Palm Jumeirah Rd 6,Dubai,Dubai,00000,Hazza Al Mansouri,Male,1983-12-13
+Vietnam,Dong Khoi 10,Ho Chi Minh City,Ho Chi Minh,700000,Ho Chi Minh,Male,1890-05-19
+Vietnam,Trang Tien 25,Hanoi,Hanoi,100000,Vo Nguyen Giap,Male,1911-08-25
+Vietnam,Tran Phu 5,Da Nang,Da Nang,550000,My Tam,Female,1981-01-16
+Vietnam,Le Loi 22,Hue,Thua Thien Hue,530000,Bao Dai,Male,1913-10-22
+Vietnam,Nguyen Van Linh 15,Can Tho,Can Tho,900000,Son Tung MTP,Male,1994-07-05
+Vietnam,Tran Hung Dao 8,Hoi An,Quang Nam,560000,Trinh Cong Son,Male,1939-02-28
+Vietnam,Bach Dang 3,Nha Trang,Khanh Hoa,650000,Dang Le Nguyen Vu,Male,1971-02-10
+Vietnam,Hoang Dieu 12,Da Lat,Lam Dong,670000,Xuan Dieu,Male,1916-02-02
+Vietnam,Dien Bien Phu 7,Hai Phong,Hai Phong,180000,Pham Nhat Vuong,Male,1968-08-05
+Vietnam,Hung Vuong 4,Vung Tau,Ba Ria-Vung Tau,790000,Viet Phuong Thao,Female,1970-06-07
+Vietnam,Le Duan 20,Vinh,Nghe An,460000,Phan Boi Chau,Male,1867-12-26
+Vietnam,Nguyen Trai 9,Thanh Hoa,Thanh Hoa,440000,Le Loi,Male,1384-09-10
+Vietnam,Ly Thuong Kiet 2,Buon Ma Thuot,Dak Lak,630000,H'Hen Nie,Female,1992-05-15
+Vietnam,Tran Quoc Toan 11,Nam Dinh,Nam Dinh,420000,Tran Hung Dao,Male,1228-01-01
+Vietnam,Ha Long Road 6,Ha Long,Quang Ninh,200000,Nguyen Cao Ky,Male,1930-09-08
+American Samoa,Main Road 10,Pago Pago,Tutuila,96799,Tulsi Gabbard,Female,1981-04-12
+American Samoa,Bay Area 5,Fagatogo,Tutuila,96799,Samoa Joe,Male,1979-03-17
+American Samoa,Utulei Beach Rd 22,Utulei,Tutuila,96799,Eni Faleomavaega,Male,1943-08-15
+American Samoa,Tafuna Highway 15,Tafuna,Tutuila,96799,Lisa Marie,Female,1988-02-20
+American Samoa,Leone Village Rd 8,Leone,Tutuila,96799,Mike Iupati,Male,1987-05-12
+American Samoa,Vaitogi Park 3,Vaitogi,Tutuila,96799,Troy Polamalu,Male,1981-04-19
+American Samoa,Aua Stream 12,Aua,Tutuila,96799,Junior Seau,Male,1969-01-19
+American Samoa,Malaeloa Rd 7,Malaeloa,Tutuila,96799,Shalom Luani,Male,1994-08-05
+American Samoa,Fagaitua Bay 4,Fagaitua,Tutuila,96799,Domata Peko,Male,1984-11-27
+American Samoa,Nu'uuli Place 20,Nu'uuli,Tutuila,96799,Frankie Luvu,Male,1996-09-19
+American Samoa,Pava'ia'i St 9,Pava'ia'i,Tutuila,96799,Penei Sewell,Male,2000-10-09
+American Samoa,Ili'ili Road 2,Ili'ili,Tutuila,96799,Lofa Tatupu,Male,1982-11-15
+American Samoa,Vatia Bay Rd 11,Vatia,Tutuila,96799,Matt Toeaina,Male,1984-10-09
+American Samoa,Amouli Beach 6,Amouli,Tutuila,96799,Isa Nacewa,Male,1982-07-22
+American Samoa,Fagamalo St 55,Fagamalo,Tutuila,96799,Paul Soliai,Male,1983-12-30
+Argentina,Avenida 9 de Julio 10,Buenos Aires,CABA,C1043,Lionel Messi,Male,1987-06-24
+Argentina,Calle Florida 25,Buenos Aires,CABA,C1005,Eva Peron,Female,1919-05-07
+Argentina,Avenida Corrientes 5,Buenos Aires,CABA,C1043,Jorge Luis Borges,Male,1899-08-24
+Argentina,Calle San Martin 22,Mendoza,Mendoza,M5500,Jose de San Martin,Male,1778-02-25
+Argentina,Boulevard Oroño 15,Rosario,Santa Fe,S2000,Che Guevara,Male,1928-06-14
+Argentina,Avenida Colon 8,Cordoba,Cordoba,X5000,Papa Francisco,Male,1936-12-17
+Argentina,Calle Mitre 3,San Carlos de Bariloche,Rio Negro,R8400,Gabriela Sabatini,Female,1970-05-16
+Argentina,Avenida Libertador 12,Buenos Aires,CABA,C1425,Diego Maradona,Male,1960-10-30
+Argentina,Calle 7 7,La Plata,Buenos Aires,B1900,Juan Manuel Fangio,Male,1911-06-24
+Argentina,Peatonal San Martin 4,Mar del Plata,Buenos Aires,B7600,Astor Piazzolla,Male,1921-03-11
+Argentina,Calle Buenos Aires 20,Salta,Salta,A4400,Mercedes Sosa,Female,1935-07-09
+Argentina,Avenida San Martin 9,Ushuaia,Tierra del Fuego,V9410,Carlos Gardel,Male,1890-12-11
+Argentina,Calle 25 de Mayo 2,San Miguel de Tucuman,Tucuman,T4000,Lola Mora,Female,1866-11-17
+Argentina,Calle Roca 11,Neuquen,Neuquen,Q8300,Manu Ginobili,Male,1977-07-28
+Argentina,Costanera 6,Posadas,Misiones,N3300,Horacio Quiroga,Male,1878-12-31
+Azerbaijan,Nizami Street 10,Baku,Baku,AZ1000,Ilham Aliyev,Male,1961-12-24
+Azerbaijan,Neftchilar Avenue 25,Baku,Baku,AZ1000,Mehriban Aliyeva,Female,1964-08-26
+Azerbaijan,Heydar Aliyev Ave 5,Ganja,Ganja,AZ2000,Nizami Ganjavi,Male,1141-01-01
+Azerbaijan,Ataturk Avenue 22,Nakhchivan,Nakhchivan,AZ7000,Heydar Aliyev,Male,1923-05-10
+Azerbaijan,Mammad Amin Rasulzadeh 15,Sumqayit,Sumqayit,AZ5000,Uzeyir Hajibeyov,Male,1885-09-18
+Azerbaijan,Shah Ismail Khatai 8,Mingachevir,Mingachevir,AZ4500,Muslim Magomayev,Male,1942-08-17
+Azerbaijan,Tabriz Street 3,Lankaran,Lankaran,AZ4200,Samed Vurgun,Male,1906-03-21
+Azerbaijan,Karabakh Street 12,Shusha,Karabakh,AZ5800,Natavan,Female,1832-08-15
+Azerbaijan,Baku Street 7,Sheki,Sheki,AZ5500,Fikret Amirov,Male,1922-11-22
+Azerbaijan,Azerbaijan Avenue 4,Shirvan,Shirvan,AZ1800,Gara Garayev,Male,1918-02-05
+Azerbaijan,Independence St 20,Quba,Quba,AZ4000,Zeynab Khanlarova,Female,1936-12-28
+Azerbaijan,Caspian Street 9,Astara,Astara,AZ0700,Rashid Behbudov,Male,1915-12-14
+Azerbaijan,Mountain View 2,Gabala,Gabala,AZ3600,Polad Bulbuloglu,Male,1945-02-04
+Azerbaijan,River Side 11,Zaqatala,Zaqatala,AZ6200,Alim Qasimov,Male,1957-08-14
+Azerbaijan,Old City Rd 6,Baku,Baku,AZ1000,Tahir Salahov,Male,1928-11-29
+Barbados,Broad Street 10,Bridgetown,Saint Michael,BB11000,Rihanna,Female,1988-02-20
+Barbados,St. Lawrence Gap 25,Christ Church,Christ Church,BB15000,Garfield Sobers,Male,1936-07-28
+Barbados,Holetown Main Rd 5,Holetown,Saint James,BB24000,Obadele Thompson,Male,1976-03-30
+Barbados,Oistins Main Rd 22,Oistins,Christ Church,BB17000,Mia Mottley,Female,1965-10-01
+Barbados,Speightstown Main Rd 15,Speightstown,Saint Peter,BB26000,Frank Worrell,Male,1924-08-01
+Barbados,Bathsheba Coast Rd 8,Bathsheba,Saint Joseph,BB21000,Shontelle,Female,1985-10-04
+Barbados,Crane Beach Rd 3,The Crane,Saint Philip,BB18000,Jason Holder,Male,1991-11-05
+Barbados,Welches Road 12,Welches,Saint Thomas,BB22000,Kemar Roach,Male,1988-06-30
+Barbados,Gun Hill 7,Gun Hill,Saint George,BB19000,George Lamming,Male,1927-06-08
+Barbados,Cherry Tree Hill 4,Cherry Tree Hill,Saint Andrew,BB25000,Kamau Brathwaite,Male,1930-05-11
+Barbados,Black Rock 20,Black Rock,Saint Michael,BB12000,Shai Hope,Male,1993-11-10
+Barbados,Paynes Bay 9,Paynes Bay,Saint James,BB24000,Jofra Archer,Male,1995-04-01
+Barbados,Rockley New Rd 2,Rockley,Christ Church,BB15000,Hayley Matthews,Female,1998-03-19
+Barbados,Six Cross Roads 11,Six Cross Roads,Saint Philip,BB18000,Kraigg Brathwaite,Male,1992-12-02
+Barbados,Mullins Bay 6,Mullins,Saint Peter,BB26000,Tino Best,Male,1981-08-26
+Benin,Avenue Steinmetz 10,Cotonou,Littoral,01 BP,Angelique Kidjo,Female,1960-07-14
+Benin,Boulevard de la Marina 25,Cotonou,Littoral,02 BP,Patrice Talon,Male,1958-05-01
+Benin,Rue du Gouverneur 5,Porto-Novo,Oueme,03 BP,Mathieu Kerekou,Male,1933-09-02
+Benin,Route de Ouidah 22,Ouidah,Atlantique,04 BP,Djimon Hounsou,Male,1964-04-24
+Benin,Place Goho 15,Abomey,Zou,05 BP,Behanzin,Male,1844-01-01
+Benin,Avenue de la Paix 8,Parakou,Borgou,06 BP,Hubert Maga,Male,1916-08-10
+Benin,Rue des Cocotiers 3,Grand-Popo,Mono,07 BP,Grace Doe,Female,1985-02-15
+Benin,Route de Natitingou 12,Natitingou,Atakora,08 BP,Yayi Boni,Male,1952-07-01
+Benin,Carrefour Kilibo 7,Kandi,Alibori,09 BP,Bio Guera,Male,1856-01-01
+Benin,Rue du Marche 4,Lokossa,Mono,10 BP,Sessime,Female,1984-02-20
+Benin,Avenue de l'Independance 20,Bohicon,Zou,11 BP,Nicéphore Soglo,Male,1934-11-29
+Benin,Route de Savalou 9,Savalou,Collines,12 BP,Bella Bellow,Female,1945-01-01
+Benin,Place des Martyrs 2,Djougou,Donga,13 BP,Abdoulaye Bio Tchane,Male,1952-10-25
+Benin,Rue de la Lagune 11,Allada,Atlantique,14 BP,Toussaint Louverture,Male,1743-05-20
+Benin,Boulevard Saint Michel 6,Cotonou,Littoral,15 BP,Lionel Zinsou,Male,1954-10-23
+Bosnia and Herzegovina,Marsala Tita 10,Sarajevo,Sarajevo,71000,Edin Dzeko,Male,1986-03-17
+Bosnia and Herzegovina,Ferhadija 25,Sarajevo,Sarajevo,71000,Goran Bregovic,Male,1950-03-22
+Bosnia and Herzegovina,Bulevar Mira 5,Banja Luka,Republika Srpska,78000,Milorad Dodik,Male,1959-03-12
+Bosnia and Herzegovina,Stari Most 22,Mostar,Herzegovina-Neretva,88000,Aleksa Santic,Male,1868-05-27
+Bosnia and Herzegovina,Trg Slobode 15,Tuzla,Tuzla,75000,Miralem Pjanic,Male,1990-04-02
+Bosnia and Herzegovina,Kralja Tvrtka 8,Zenica,Zenica-Doboj,72000,Danis Tanovic,Male,1969-02-20
+Bosnia and Herzegovina,Karadjordjeva 3,Bijeljina,Republika Srpska,76300,Savo Milosevic,Male,1973-09-02
+Bosnia and Herzegovina,Bulevar Obala Kulina Bana 12,Sarajevo,Sarajevo,71000,Dino Merlin,Male,1962-09-12
+Bosnia and Herzegovina,Titova 7,Bihac,Una-Sana,77000,Hamdija Pozderac,Male,1924-01-15
+Bosnia and Herzegovina,Trebinje Old Town 4,Trebinje,Republika Srpska,89101,Jovan Ducic,Male,1871-02-17
+Bosnia and Herzegovina,Vukovarska 20,Siroki Brijeg,West Herzegovina,88220,Gojko Susak,Male,1945-03-16
+Bosnia and Herzegovina,Kulina Bana 9,Brcko,Brcko District,76100,Lepa Brena,Female,1960-10-20
+Bosnia and Herzegovina,Bosanska 2,Travnik,Central Bosnia,72270,Ivo Andric,Male,1892-10-09
+Bosnia and Herzegovina,Kralja Petra I 11,Doboj,Republika Srpska,74000,Ognjen Kuzmic,Male,1990-05-16
+Bosnia and Herzegovina,Marsala Tita 6,Konjic,Herzegovina-Neretva,88400,Ante Markovic,Male,1924-11-25
+Bulgaria,Vitosha Boulevard 10,Sofia,Sofia,1000,Hristo Stoichkov,Male,1966-02-08
+Bulgaria,Alexander Nevsky Sq 25,Sofia,Sofia,1000,Nina Dobrev,Female,1989-01-09
+Bulgaria,Vladislav Varnenchik 5,Varna,Varna,9000,Grigor Dimitrov,Male,1991-05-16
+Bulgaria,Knyaz Boris I 22,Plovdiv,Plovdiv,4000,Stefka Kostadinova,Female,1965-03-25
+Bulgaria,Alexandrovska 15,Burgas,Burgas,8000,Dimitar Berbatov,Male,1981-01-30
+Bulgaria,Tsar Osvoboditel 8,Ruse,Ruse,7000,Elias Canetti,Male,1905-07-25
+Bulgaria,Lipnik 3,Stara Zagora,Stara Zagora,6000,Veselin Topalov,Male,1975-03-15
+Bulgaria,Dorostol 12,Pleven,Pleven,5800,Slavi Trifonov,Male,1966-10-18
+Bulgaria,Preslav 7,Blagoevgrad,Blagoevgrad,2700,Georgi Asparuhov,Male,1943-05-04
+Bulgaria,Slivnitsa 4,Sliven,Sliven,8800,Yordan Letchkov,Male,1967-07-09
+Bulgaria,Bulgaria Blvd 20,Veliko Tarnovo,Veliko Tarnovo,5000,Hristo Botev,Male,1848-01-06
+Bulgaria,Pirin 9,Bansko,Blagoevgrad,2770,Neofit Rilski,Male,1793-01-01
+Bulgaria,Cherno More 2,Nesebar,Burgas,8230,Kubrat Pulev,Male,1981-05-04
+Bulgaria,Rozova Dolina 11,Kazanlak,Stara Zagora,6100,Chudomir,Male,1890-03-25
+Bulgaria,Makedonia 6,Dobrich,Dobrich,9300,Dora Gabe,Female,1888-08-16
+Canada,Yonge Street 10,Toronto,Ontario,M5B 2H1,Justin Bieber,Male,1994-03-01
+Canada,Robson Street 25,Vancouver,British Columbia,V6B 2B2,Ryan Reynolds,Male,1976-10-23
+Canada,Rue Sainte-Catherine 5,Montreal,Quebec,H3B 1A1,Celine Dion,Female,1968-03-30
+Canada,Elgin Street 22,Ottawa,Ontario,K1P 5K7,Justin Trudeau,Male,1971-12-25
+Canada,Jasper Avenue 15,Edmonton,Alberta,T5J 1N9,Michael J. Fox,Male,1961-06-09
+Canada,Portage Avenue 8,Winnipeg,Manitoba,R3C 0B9,Terry Fox,Male,1958-07-28
+Canada,Granville Street 3,Halifax,Nova Scotia,B3J 1X2,Sidney Crosby,Male,1987-08-07
+Canada,Stephen Avenue 12,Calgary,Alberta,T2P 1C1,Bret Hart,Male,1957-07-02
+Canada,Water Street 7,St. John's,Newfoundland,A1C 1A1,Rick Mercer,Male,1969-10-17
+Canada,Queen Street 4,Charlottetown,PEI,C1A 4A2,Lucy Maud Montgomery,Female,1874-11-30
+Canada,Main Street 20,Moncton,New Brunswick,E1C 1B1,Donald Sutherland,Male,1935-07-17
+Canada,2nd Avenue 9,Saskatoon,Saskatchewan,S7K 2B2,Joni Mitchell,Female,1943-11-07
+Canada,Government Street 2,Victoria,British Columbia,V8W 1W5,Nelly Furtado,Female,1978-12-02
+Canada,King Street 11,Hamilton,Ontario,L8P 1A1,Eugene Levy,Male,1946-12-17
+Canada,4th Avenue 6,Whitehorse,Yukon,Y1A 1H1,Pierre Berton,Male,1920-07-12
+Chile,Avenida Libertador 10,Santiago,Santiago,8320000,Pablo Neruda,Male,1904-07-12
+Chile,Calle Valparaiso 25,Vina del Mar,Valparaiso,2520000,Gabriela Mistral,Female,1889-04-07
+Chile,Avenida Argentina 5,Valparaiso,Valparaiso,2340000,Salvador Allende,Male,1908-06-26
+Chile,Avenida Brasil 22,Antofagasta,Antofagasta,1240000,Alexis Sanchez,Male,1988-12-19
+Chile,Calle O'Higgins 15,Concepcion,Biobio,4030000,Violeta Parra,Female,1917-10-04
+Chile,Avenida Alemania 8,Temuco,Araucania,4780000,Marcelo Salas,Male,1974-12-24
+Chile,Costanera 3,Puerto Montt,Los Lagos,5480000,Arturo Vidal,Male,1987-05-22
+Chile,Calle Roca 12,Punta Arenas,Magallanes,6200000,Gabriel Boric,Male,1986-02-11
+Chile,Avenida del Mar 7,La Serena,Coquimbo,1700000,Isabel Allende,Female,1942-08-02
+Chile,Calle Baquedano 4,Iquique,Tarapaca,1100000,Claudio Bravo,Male,1983-04-13
+Chile,Avenida Colon 20,Talcahuano,Biobio,4260000,Roberto Bolano,Male,1953-04-28
+Chile,Calle 21 de Mayo 9,Arica,Arica y Parinacota,1000000,Manuel Pellegrini,Male,1953-09-16
+Chile,Avenida Copayapu 2,Copiapo,Atacama,1530000,Nicolas Massu,Male,1979-10-10
+Chile,Calle Comercio 11,Chillan,Nuble,3780000,Bernardo O'Higgins,Male,1778-08-20
+Chile,Avenida Simpson 6,Valdivia,Los Rios,5090000,Pedro Pascal,Male,1975-04-02
+Costa Rica,Avenida Central 10,San Jose,San Jose,10101,Keylor Navas,Male,1986-12-15
+Costa Rica,Calle 5 25,Alajuela,Alajuela,20101,Oscar Arias,Male,1940-09-13
+Costa Rica,Avenida 2 5,Heredia,Heredia,40101,Claudia Poll,Female,1972-12-21
+Costa Rica,Paseo de los Turistas 22,Puntarenas,Puntarenas,60101,Franklin Chang-Diaz,Male,1950-04-05
+Costa Rica,Avenida 1 15,Cartago,Cartago,30101,Laura Chinchilla,Female,1959-03-28
+Costa Rica,Calle 37 8,Liberia,Guanacaste,50101,Bryan Ruiz,Male,1985-08-18
+Costa Rica,Avenida 4 3,Limon,Limon,70101,Nery Brenes,Male,1985-09-25
+Costa Rica,Calle Real 12,Escazu,San Jose,10201,Chavela Vargas,Female,1919-04-17
+Costa Rica,Avenida Pastor 7,San Pedro,San Jose,11501,Joel Campbell,Male,1992-06-26
+Costa Rica,Calle 1 4,San Ramon,Alajuela,20201,Jose Figueres Ferrer,Male,1906-09-25
+Costa Rica,Avenida 3 20,Ciudad Quesada,Alajuela,21001,Andrey Amador,Male,1986-08-29
+Costa Rica,Calle 9 9,Turrialba,Cartago,30501,Shirley Cruz,Female,1985-08-28
+Costa Rica,Avenida 6 2,Santa Cruz,Guanacaste,50301,Debi Nova,Female,1980-08-06
+Costa Rica,Calle 11 11,Nicoya,Guanacaste,50201,Celso Borges,Male,1988-05-27
+Costa Rica,Avenida 8 6,Quepos,Puntarenas,60601,Paulo Wanchope,Male,1976-07-31
+Cyprus,Ledra Street 10,Nicosia,Nicosia,1010,Makarios III,Male,1913-08-13
+Cyprus,Finikoudes 25,Larnaca,Larnaca,6023,Anna Vissi,Female,1957-12-20
+Cyprus,Anexartisias 5,Limassol,Limassol,3036,Marcos Baghdatis,Male,1985-06-17
+Cyprus,Poseidonos Ave 22,Paphos,Paphos,8042,Rauf Denktas,Male,1924-01-27
+Cyprus,Nissi Avenue 15,Ayia Napa,Famagusta,5330,George Michael,Male,1963-06-25
+Cyprus,Protaras Ave 8,Protaras,Famagusta,5296,Hal Ozsan,Male,1976-10-26
+Cyprus,Griva Digeni 3,Kyrenia,Kyrenia,9930,Dervis Eroglu,Male,1938-03-07
+Cyprus,Eleftherias Sq 12,Nicosia,Nicosia,1011,Tassos Papadopoulos,Male,1934-01-07
+Cyprus,Zenon Kitieos 7,Larnaca,Larnaca,6022,Zeno of Citium,Male,0334-01-01
+Cyprus,Gladstonos 4,Limassol,Limassol,3031,Marios Tokas,Male,1954-06-08
+Cyprus,Apostolou Pavlou 20,Paphos,Paphos,8046,Archbishop Chrysostomos II,Male,1941-04-10
+Cyprus,Makarios Ave 9,Paralimni,Famagusta,5280,Eleni Artymata,Female,1986-05-16
+Cyprus,Demokratia Ave 2,Morfou,Nicosia,9970,Serdar Denktas,Male,1959-01-01
+Cyprus,Kyriakou Matsi 11,Aradippou,Larnaca,7102,Michalis Konstantinou,Male,1978-02-19
+Cyprus,Spyrou Kyprianou 6,Strovolos,Nicosia,2040,Diam's,Female,1980-07-25
+Dominica,Independence Street 10,Roseau,Saint George,00152,Roosevelt Skerrit,Male,1972-06-08
+Dominica,Bay Street 25,Portsmouth,Saint John,00152,Jean Rhys,Female,1890-08-24
+Dominica,Victoria Street 5,Roseau,Saint George,00152,Eugenia Charles,Female,1919-05-15
+Dominica,Main Road 22,Marigot,Saint Andrew,00152,Lennox Honychurch,Male,1952-12-27
+Dominica,Church Street 15,Grand Bay,Saint Patrick,00152,Pierre Charles,Male,1954-06-30
+Dominica,High Street 8,Saint Joseph,Saint Joseph,00152,Nasio Fontaine,Male,1969-05-09
+Dominica,River Street 3,Mahaut,Saint Paul,00152,Crispin Gregoire,Male,1956-02-12
+Dominica,Castle Bruce Rd 12,Castle Bruce,Saint David,00152,Alwin Bully,Male,1948-11-23
+Dominica,La Plaine Rd 7,La Plaine,Saint Patrick,00152,Ophelia Marie,Female,1951-03-15
+Dominica,Salisbury Main Rd 4,Salisbury,Saint Joseph,00152,Kelver Darroux,Male,1985-07-20
+Dominica,Wesley Main Rd 20,Wesley,Saint Andrew,00152,Fidel Grant,Male,1980-04-10
+Dominica,Soufriere Rd 9,Soufriere,Saint Mark,00152,Denise Charles,Female,1982-09-18
+Dominica,Calibishie Rd 2,Calibishie,Saint Andrew,00152,Reginald Austrie,Male,1960-01-15
+Dominica,Pointe Michel Rd 11,Pointe Michel,Saint Luke,00152,Alphonsus,Male,1970-06-05
+Dominica,Woodford Hill Rd 6,Woodford Hill,Saint Andrew,00152,Roosevelt Douglas,Male,1941-10-15
+Eritrea,Harnet Avenue 10,Asmara,Maekel,12345,Isaias Afwerki,Male,1946-02-02
+Eritrea,Keren Road 25,Keren,Anseba,23456,Zersenay Tadese,Male,1982-02-08
+Eritrea,Massawa Port Rd 5,Massawa,Northern Red Sea,34567,Meb Keflezighi,Male,1975-05-05
+Eritrea,Assab Main St 22,Assab,Southern Red Sea,45678,Natnael Berhane,Male,1991-01-05
+Eritrea,Mendefera Rd 15,Mendefera,Southern,56789,Ghirmay Ghebreslassie,Male,1995-11-14
+Eritrea,Nakfa Avenue 8,Nakfa,Northern Red Sea,67890,Helen Meles,Female,1966-09-11
+Eritrea,Agordat St 3,Agordat,Gash-Barka,78901,Yemanebaria,Male,1980-04-20
+Eritrea,Barentu Hwy 12,Barentu,Gash-Barka,89012,Daniel Teklehaimanot,Male,1988-11-10
+Eritrea,Adi Keyh Rd 7,Adi Keyh,Southern,90123,Merhawi Kudus,Male,1994-01-23
+Eritrea,Dekemhare St 4,Dekemhare,Southern,01234,Alexander Isak,Male,1999-09-21
+Eritrea,Senafe Rd 20,Senafe,Southern,12340,Zerisenay,Male,1982-02-08
+Eritrea,Ghinda Main Rd 9,Ghinda,Northern Red Sea,23450,Abrehet,Female,1990-05-15
+Eritrea,Tessenei Hwy 2,Tessenei,Gash-Barka,34560,Idris,Male,1978-08-25
+Eritrea,Afabet Rd 11,Afabet,Northern Red Sea,45670,Hamid,Male,1985-03-12
+Eritrea,Segheneyti St 6,Segheneyti,Southern,56780,Senait,Female,1992-10-05
+Finland,Mannerheimintie 10,Helsinki,Uusimaa,00100,Kimi Raikkonen,Male,1979-10-17
+Finland,Aurakatu 25,Turku,Southwest Finland,20100,Paavo Nurmi,Male,1897-06-13
+Finland,Hameenkatu 5,Tampere,Pirkanmaa,33100,Tove Jansson,Female,1914-08-09
+Finland,Kirkkokatu 22,Oulu,North Ostrobothnia,90100,Martti Ahtisaari,Male,1937-06-23
+Finland,Kauppakatu 15,Jyvaskyla,Central Finland,40100,Alvar Aalto,Male,1898-02-03
+Finland,Puijonkatu 8,Kuopio,North Savo,70100,Sanna Marin,Female,1985-11-16
+Finland,Aleksanterinkatu 3,Lahti,Paijanne Tavastia,15110,Jari Litmanen,Male,1971-02-20
+Finland,Isokatu 12,Rovaniemi,Lapland,96200,Lordi,Male,1974-02-15
+Finland,Linnankatu 7,Savonlinna,South Savo,57130,Tarja Halonen,Female,1943-12-24
+Finland,Torikatu 4,Joensuu,North Karelia,80100,Kaisa Makarainen,Female,1983-01-11
+Finland,Vasaesplanaden 20,Vaasa,Ostrobothnia,65100,Jean Sibelius,Male,1865-12-08
+Finland,Raatihuoneenkatu 9,Pori,Satakunta,28100,Antti Ahlstrom,Male,1827-11-07
+Finland,Keskuskatu 2,Kotka,Kymenlaakso,48100,Teemu Selanne,Male,1970-07-03
+Finland,Seminaarinkatu 11,Rauma,Satakunta,26100,Mika Hakkinen,Male,1968-09-28
+Finland,Olavinkatu 6,Mikkeli,South Savo,50100,Elias Lonnrot,Male,1802-04-09
+Germany,Unter den Linden 10,Berlin,Berlin,10117,Angela Merkel,Female,1954-07-17
+Germany,Marienplatz 25,Munich,Bavaria,80331,Albert Einstein,Male,1879-03-14
+Germany,Reeperbahn 5,Hamburg,Hamburg,20359,Karl Lagerfeld,Male,1933-09-10
+Germany,Zeil 22,Frankfurt,Hesse,60313,Johann Wolfgang von Goethe,Male,1749-08-28
+Germany,Konigsallee 15,Dusseldorf,North Rhine-Westphalia,40212,Heidi Klum,Female,1973-06-01
+Germany,Schildergasse 8,Cologne,North Rhine-Westphalia,50667,Michael Schumacher,Male,1969-01-03
+Germany,Konigstrasse 3,Stuttgart,Baden-Wurttemberg,70173,Jurgen Klopp,Male,1967-06-16
+Germany,Prager Strasse 12,Dresden,Saxony,01069,Richard Wagner,Male,1813-05-22
+Germany,Petersstrasse 7,Leipzig,Saxony,04109,Johann Sebastian Bach,Male,1685-03-31
+Germany,Lange Strasse 4,Rostock,Mecklenburg-Vorpommern,18055,Toni Kroos,Male,1990-01-04
+Germany,Kaiserstrasse 20,Karlsruhe,Baden-Wurttemberg,76133,Carl Benz,Male,1844-11-25
+Germany,Westenhellweg 9,Dortmund,North Rhine-Westphalia,44137,Marco Reus,Male,1989-05-31
+Germany,Georgstrasse 2,Hanover,Lower Saxony,30159,Lena Meyer-Landrut,Female,1991-05-23
+Germany,Kramerstrasse 11,Bremen,Bremen,28195,James Last,Male,1929-04-17
+Germany,Plock 6,Heidelberg,Baden-Wurttemberg,69117,Steffi Graf,Female,1969-06-14
+Iceland,Laugavegur 10,Reykjavik,Capital Region,101,Bjork,Female,1965-11-21
+Iceland,Hafnarstraeti 25,Akureyri,Northeast,600,Eidur Gudjohnsen,Male,1978-09-15
+Iceland,Austurvegur 5,Selfoss,South,800,Halldor Laxness,Male,1902-04-23
+Iceland,Adalgata 22,Keflavik,Southern Peninsula,230,Sigur Ros,Male,1975-04-23
+Iceland,Strandgata 15,Hafnarfjordur,Capital Region,220,Gylfi Sigurdsson,Male,1989-09-08
+Iceland,Egilsgata 8,Borgarnes,West,310,Snorri Sturluson,Male,1179-01-01
+Iceland,Kirkjuvegur 3,Vestmannaeyjar,South,900,Anita Briem,Female,1982-05-29
+Iceland,Skolavordustigur 12,Reykjavik,Capital Region,101,Olafur Arnalds,Male,1986-11-03
+Iceland,Hafnargata 7,Isafjordur,Westfjords,400,Vigdis Finnbogadottir,Female,1930-04-15
+Iceland,Sudurlandsvegur 4,Vik,South,870,Katrin Jakobsdottir,Female,1976-02-01
+Iceland,Vallargata 20,Sandgerdi,Southern Peninsula,245,Aron Gunnarsson,Male,1989-04-22
+Iceland,Sunnubraut 9,Grindavik,Southern Peninsula,240,Alfred Finnbogason,Male,1989-02-01
+Iceland,Hringbraut 2,Husavik,Northeast,640,Of Monsters and Men,Female,1989-05-06
+Iceland,Fjordur 11,Seydisfjordur,East,710,Baltasar Kormakur,Male,1966-02-27
+Iceland,Brekkugata 6,Tingeyri,Westfjords,470,Hafthor Bjornsson,Male,1988-11-26
+Ireland,Grafton Street 10,Dublin,Leinster,D02,Bono,Male,1960-05-10
+Ireland,Patrick Street 25,Cork,Munster,T12,Cillian Murphy,Male,1976-05-25
+Ireland,O'Connell Street 5,Limerick,Munster,V94,Dolores O'Riordan,Female,1971-09-06
+Ireland,Shop Street 22,Galway,Connacht,H91,Ed Sheeran,Male,1991-02-17
+Ireland,High Street 15,Kilkenny,Leinster,R95,Saoirse Ronan,Female,1994-04-12
+Ireland,The Quay 8,Waterford,Munster,X91,Val Doonican,Male,1927-02-03
+Ireland,West Street 3,Drogheda,Leinster,A92,Pierce Brosnan,Male,1953-05-16
+Ireland,Main Street 12,Killarney,Munster,V93,Michael Fassbender,Male,1977-04-02
+Ireland,Quay Street 7,Sligo,Connacht,F91,W.B. Yeats,Male,1865-06-13
+Ireland,Market Street 4,Ennis,Munster,V95,Sharon Shannon,Female,1968-06-08
+Ireland,Bridge Street 20,Westport,Connacht,F28,Liam Neeson,Male,1952-06-07
+Ireland,Main St 9,Letterkenny,Ulster,F92,Enya,Female,1961-05-17
+Ireland,Pearse Street 2,Athlone,Leinster,N37,Niall Horan,Male,1993-09-13
+Ireland,Castle Street 11,Tralee,Munster,V92,Colin Farrell,Male,1976-05-31
+Ireland,Narrow West St 6,Dundalk,Leinster,A91,The Corrs,Female,1974-05-17
+Jordan,Rainbow Street 10,Amman,Amman,11181,Queen Rania,Female,1970-08-31
+Jordan,King Hussein St 25,Irbid,Irbid,21110,Abdullah II,Male,1962-01-30
+Jordan,K. Talal St 5,Zarqa,Zarqa,13110,Abu Musab,Male,1966-10-30
+Jordan,Aqaba Corniche 22,Aqaba,Aqaba,77110,Omar Razzaz,Male,1960-01-01
+Jordan,Tourism Street 15,Madaba,Madaba,17110,Mais Hamdan,Female,1982-11-06
+Jordan,Jerash Main Rd 8,Jerash,Jerash,26110,Diana Karazon,Female,1983-10-30
+Jordan,Petra Street 3,Wadi Musa,Ma'an,71810,Saba Mubarak,Female,1976-04-10
+Jordan,Salt Main St 12,Salt,Balqa,19110,Wael Kfoury,Male,1974-09-14
+Jordan,Karak Castle Rd 7,Karak,Karak,61110,Muath Al-Kasasbeh,Male,1988-05-29
+Jordan,Ma'an Main St 4,Ma'an,Ma'an,71110,Tawfiq Al-Nasser,Male,1910-01-01
+Jordan,Ajloun Castle Rd 20,Ajloun,Ajloun,26810,Monther Rayahneh,Male,1979-05-05
+Jordan,Tafilah Main St 9,Tafilah,Tafilah,66110,Adnan Badran,Male,1935-12-15
+Jordan,Mafraq Highway 2,Mafraq,Mafraq,25110,Bisher Al-Khasawneh,Male,1969-01-27
+Jordan,Dead Sea Rd 11,Sowayma,Balqa,11190,Ragheb Alama,Male,1962-06-07
+Jordan,Ramtha Border Rd 6,Ramtha,Irbid,21410,Hamza Al-Dardour,Male,1991-05-12
+Malaysia,Jalan Bukit Bintang 10,Kuala Lumpur,Federal Territory,55100,Michelle Yeoh,Female,1962-08-06
+Malaysia,Gurney Drive 25,George Town,Penang,10250,Jimmy Choo,Male,1948-11-15
+Malaysia,Jonker Walk 5,Malacca City,Malacca,75200,Lee Chong Wei,Male,1982-10-21
+Malaysia,Jalan Wong Ah Fook 22,Johor Bahru,Johor,80000,Siti Nurhaliza,Female,1979-01-11
+Malaysia,Gaya Street 15,Kota Kinabalu,Sabah,88000,Pandelela Rinong,Female,1993-03-02
+Malaysia,Waterfront Road 8,Kuching,Sarawak,93000,James Wan,Male,1977-02-26
+Malaysia,Jalan Sultan Idris 3,Ipoh,Perak,30000,Tony Fernandes,Male,1964-04-30
+Malaysia,Jalan Tun Razak 12,Kuantan,Pahang,25000,Najib Razak,Male,1953-07-23
+Malaysia,Jalan Pantai Batu Buruk 7,Kuala Terengganu,Terengganu,20400,Azizulhasni Awang,Male,1988-01-05
+Malaysia,Jalan Pintu Pong 4,Kota Bharu,Kelantan,15000,Neelofa,Female,1989-02-10
+Malaysia,Jalan Taming Sari 20,Taiping,Perak,34000,Nicol David,Female,1983-08-26
+Malaysia,Persiaran Perdana 9,Putrajaya,Federal Territory,62000,Mahathir Mohamad,Male,1925-07-10
+Malaysia,Jalan Utara 2,Petaling Jaya,Selangor,46200,Yuna,Female,1986-11-14
+Malaysia,Jalan McKerron 11,Seremban,Negeri Sembilan,70000,Sheikh Muszaphar,Male,1972-07-27
+Malaysia,Jalan Kangar 6,Kangar,Perlis,01000,Faizal Tahir,Male,1978-10-26
+Nepal,Durbar Marg 10,Kathmandu,Bagmati,44600,Tenzing Norgay,Male,1914-05-29
+Nepal,Lakeside Road 25,Pokhara,Gandaki,33700,Gautama Buddha,Male,0563-04-08
+Nepal,Main Road 5,Biratnagar,Province 1,56613,Manisha Koirala,Female,1970-08-16
+Nepal,New Road 22,Patan,Bagmati,44700,Araniko,Male,1245-01-01
+Nepal,Tribhuvan Highway 15,Hetauda,Bagmati,44100,Bipul Chettri,Male,1980-08-06
+Nepal,Mahendra Path 8,Dharan,Province 1,56700,Sandeep Lamichhane,Male,2000-08-02
+Nepal,Adarshanagar 3,Birgunj,Madhesh,44300,Prabal Gurung,Male,1979-03-31
+Nepal,Lumbini Road 12,Bhairahawa,Lumbini,32900,Paras Khadka,Male,1987-10-24
+Nepal,East West Hwy 7,Bharatpur,Bagmati,44200,Pushpa Kamal Dahal,Male,1954-12-11
+Nepal,Bank Road 4,Nepalgunj,Lumbini,21900,Sushil Koirala,Male,1939-08-12
+Nepal,Dhangadhi Main Rd 20,Dhangadhi,Sudurpashchim,10900,Sher Bahadur Deuba,Male,1946-06-13
+Nepal,Bhimdatta Pant Hwy 9,Mahendranagar,Sudurpashchim,10400,Rekha Thapa,Female,1982-08-21
+Nepal,Janakpur Road 2,Janakpur,Madhesh,45600,Sita,Female,1000-01-01
+Nepal,Tansen Road 11,Tansen,Lumbini,32500,Madhav Kumar Nepal,Male,1953-03-06
+Nepal,Ilam Tea Garden 6,Ilam,Province 1,57300,Tara Devi,Female,1945-01-15
+Norway,Karl Johans gate 10,Oslo,Oslo,0026,Magnus Carlsen,Male,1990-11-30
+Norway,Bryggen 25,Bergen,Vestland,5003,Kygo,Male,1991-09-11
+Norway,Munkegata 5,Trondheim,Trondelag,7013,Marit Bjoergen,Female,1980-03-21
+Norway,Storgata 22,Tromso,Troms og Finnmark,9008,Lene Marlin,Female,1980-08-17
+Norway,Ovre Holmegate 15,Stavanger,Rogaland,4006,Alexander Rybak,Male,1986-05-13
+Norway,Markens gate 8,Kristiansand,Agder,4611,Mette-Marit,Female,1973-08-19
+Norway,Storgaten 3,Drammen,Viken,3015,Martin Odegaard,Male,1998-12-17
+Norway,Kirkegata 12,Alesund,More og Romsdal,6005,John Arne Riise,Male,1980-09-24
+Norway,Torggata 7,Bodo,Nordland,8006,Morten Gamst Pedersen,Male,1981-09-08
+Norway,Storgata 4,Lillehammer,Innlandet,2609,Sigrid Undset,Female,1882-05-20
+Norway,Strandgata 20,Sandnes,Rogaland,4307,Ingebrigtsen brothers,Male,2000-09-19
+Norway,Glasshuspassasjen 9,Bodo,Nordland,8006,Hamsun,Male,1859-08-04
+Norway,Radhusgata 2,Haugesund,Rogaland,5527,Susanne Sundfor,Female,1986-03-19
+Norway,Nedre Strandgate 11,Stavanger,Rogaland,4005,Erling Haaland,Male,2000-07-21
+Norway,Torvet 6,Larvik,Vestfold og Telemark,3256,Thor Heyerdahl,Male,1914-10-06
+Portugal,Avenida da Liberdade 10,Lisbon,Lisbon,1250,Cristiano Ronaldo,Male,1985-02-05
+Portugal,Rua de Santa Catarina 25,Porto,Porto,4000,Sara Sampaio,Female,1991-07-21
+Portugal,Rua da Republica 5,Faro,Algarve,8000,Salvador Sobral,Male,1989-12-28
+Portugal,Praca do Giraldo 22,Evora,Alentejo,7000,Vasco da Gama,Male,1460-01-01
+Portugal,Rua Direita 15,Coimbra,Coimbra,3000,Luís de Camões,Male,1524-01-01
+Portugal,Avenida Luisa Todi 8,Setubal,Setubal,2900,Jose Mourinho,Male,1963-01-26
+Portugal,Rua de Santo Antonio 3,Braga,Braga,4700,Diogo Dalot,Male,1999-03-18
+Portugal,Largo da Oliveira 12,Guimaraes,Braga,4800,Afonso Henriques,Male,1109-06-25
+Portugal,Avenida Arriaga 7,Funchal,Madeira,9000,Bernardo Silva,Male,1994-08-10
+Portugal,Portas do Mar 4,Ponta Delgada,Azores,9500,Nelly Furtado,Female,1978-12-02
+Portugal,Rua da Carreira 20,Cascais,Lisbon,2750,Paula Rego,Female,1935-01-26
+Portugal,Praca 8 de Maio 9,Coimbra,Coimbra,3000,Amalia Rodrigues,Female,1920-07-23
+Portugal,Rua Serpa Pinto 2,Tomar,Santarem,2300,Fernando Pessoa,Male,1888-06-13
+Portugal,Avenida Central 11,Viseu,Viseu,3500,Antonio de Oliveira Salazar,Male,1889-04-28
+Portugal,Rossio 6,Aveiro,Aveiro,3800,Jose Saramago,Male,1922-11-16
+Saudi Arabia,King Fahd Road 10,Riyadh,Riyadh,11564,Mohammed bin Salman,Male,1985-08-31
+Saudi Arabia,Tahlia Street 25,Jeddah,Makkah,21411,Osama bin Laden,Male,1957-03-10
+Saudi Arabia,King Abdulaziz Rd 5,Mecca,Makkah,21955,Prophet Muhammad,Male,0570-04-22
+Saudi Arabia,Quba Road 22,Medina,Medina,41311,Umar ibn al-Khattab,Male,0584-01-01
+Saudi Arabia,Corniche Road 15,Dammam,Eastern Province,31146,Kaizal,Male,1990-05-15
+Saudi Arabia,King Abdullah Rd 8,Khobar,Eastern Province,31952,Yasser Al-Qahtani,Male,1982-10-10
+Saudi Arabia,Prince Sultan Rd 3,Tabuk,Tabuk,71411,Faisal bin Abdulaziz,Male,1906-04-14
+Saudi Arabia,Hail City Center 12,Hail,Hail,81411,Hatim al-Tai,Male,0500-01-01
+Saudi Arabia,Abha Ring Rd 7,Abha,Asir,61411,Mohammed Abdu,Male,1949-06-12
+Saudi Arabia,Najran Main St 4,Najran,Najran,55461,Ismail,Male,1980-02-20
+Saudi Arabia,Buraidah Ring Rd 20,Buraidah,Al-Qassim,51411,Salman Al-Ouda,Male,1956-12-14
+Saudi Arabia,Jubail Industrial 9,Jubail,Eastern Province,31961,Majed Abdullah,Male,1959-11-01
+Saudi Arabia,Taif Al Hada Rd 2,Taif,Makkah,21944,Talal Maddah,Male,1940-08-05
+Saudi Arabia,Yanbu Corniche 11,Yanbu,Medina,41912,Sami Al-Jaber,Male,1972-12-11
+Saudi Arabia,Hofuf Main St 6,Al Hofuf,Eastern Province,31982,Ghazi Al-Gosaibi,Male,1940-03-03
+Slovenia,Copova ulica 10,Ljubljana,Central Slovenia,1000,Luka Doncic,Male,1999-02-28
+Slovenia,Gosposka ulica 25,Maribor,Podravska,2000,Melania Trump,Female,1970-04-26
+Slovenia,Presernova cesta 5,Kranj,Gorenjska,4000,France Preseren,Male,1800-12-03
+Slovenia,Obala 22,Portoroz,Coastal-Karst,6320,Tina Maze,Female,1983-05-02
+Slovenia,Titov trg 15,Koper,Coastal-Karst,6000,Slavoj Zizek,Male,1949-03-21
+Slovenia,Celovska cesta 8,Ljubljana,Central Slovenia,1000,Jan Oblak,Male,1993-01-07
+Slovenia,Stanetova ulica 3,Celje,Savinjska,3000,Alma Karlin,Female,1889-10-12
+Slovenia,Ljubljanska cesta 12,Bled,Gorenjska,4260,Anze Kopitar,Male,1987-08-24
+Slovenia,Cankarjeva ulica 7,Nova Gorica,Goriska,5000,Primoz Roglic,Male,1989-10-29
+Slovenia,Glavni trg 4,Novo Mesto,Southeast Slovenia,8000,Leon Stukelj,Male,1898-11-12
+Slovenia,Partizanska cesta 20,Sezana,Coastal-Karst,6210,Srecko Katanec,Male,1963-07-16
+Slovenia,Kidriceva ulica 9,Velenje,Savinjska,3320,Jolanda Ceplak,Female,1976-09-12
+Slovenia,Mestni trg 2,Ptuj,Podravska,2250,Dejan Zavec,Male,1976-03-13
+Slovenia,Trg svobode 11,Trbovlje,Zasavska,1420,Laibach,Male,1980-06-01
+Slovenia,Presernova ulica 6,Murska Sobota,Pomurska,9000,Milan Kucan,Male,1941-01-14
+Sweden,Drottninggatan 10,Stockholm,Stockholm,111 51,Zlatan Ibrahimovic,Male,1981-10-03
+Sweden,Avenyn 25,Gothenburg,Vastra Gotaland,411 36,Alicia Vikander,Female,1988-10-03
+Sweden,Sodra Forstadsgatan 5,Malmo,Skane,211 43,Anita Ekberg,Female,1931-09-29
+Sweden,Stora Gatan 22,Vasteras,Vastmanland,722 12,Nicklas Lidstrom,Male,1970-04-28
+Sweden,Kungsportsavenyen 15,Gothenburg,Vastra Gotaland,411 36,PewDiePie,Male,1989-10-24
+Sweden,Sysslomansgatan 8,Uppsala,Uppsala,753 11,Ingmar Bergman,Male,1918-07-14
+Sweden,Storgatan 3,Lulea,Norrbotten,972 32,Maud Adams,Female,1945-02-12
+Sweden,Kungsgatan 12,Orebro,Orebro,702 11,Prins Daniel,Male,1973-09-15
+Sweden,Drottninggatan 7,Helsingborg,Skane,252 21,Henrik Larsson,Male,1971-09-20
+Sweden,Nygatan 4,Linkoping,Ostergotland,582 19,Tobias Forge,Male,1981-03-03
+Sweden,Storgatan 20,Sundsvall,Vasternorrland,852 30,Helen Sjoholm,Female,1970-07-10
+Sweden,Vastra Storgatan 9,Jonkoping,Jonkoping,553 15,Agnetha Faltskog,Female,1950-04-05
+Sweden,Norra Vagen 2,Kalmar,Kalmar,392 32,Ivar Kreuger,Male,1880-03-02
+Sweden,Ostra Storgatan 11,Kristianstad,Skane,291 32,Mans Zelmerlow,Male,1986-06-13
+Sweden,Klostergatan 6,Lund,Skane,222 22,Max von Sydow,Male,1929-04-10
+Turkey,Istiklal Avenue 10,Istanbul,Marmara,34433,Tarkan,Male,1972-10-17
+Turkey,Ataturk Boulevard 25,Ankara,Central Anatolia,06680,Mustafa Kemal Ataturk,Male,1881-05-19
+Turkey,Kordon Boyu 5,Izmir,Aegean,35220,Sezen Aksu,Female,1954-07-13
+Turkey,Konyaalti Avenue 22,Antalya,Mediterranean,07070,Rustu Recber,Male,1973-05-10
+Turkey,Bagdat Avenue 15,Istanbul,Marmara,34740,Orhan Pamuk,Male,1952-06-07
+Turkey,Cekirge Street 8,Bursa,Marmara,16000,Zeki Muren,Male,1931-12-06
+Turkey,Ataturk Street 3,Adana,Mediterranean,01000,Fatih Terim,Male,1953-09-04
+Turkey,Trabzon Coastal Rd 12,Trabzon,Black Sea,61000,Senol Gunes,Male,1952-06-01
+Turkey,Gaziantep Castle Rd 7,Gaziantep,Southeastern Anatolia,27000,Hazal Kaya,Female,1990-10-01
+Turkey,Mevlana Street 4,Konya,Central Anatolia,42000,Rumi,Male,1207-09-30
+Turkey,Bodrum Marina 20,Bodrum,Aegean,48400,Halikarnas Balikcisi,Male,1890-04-17
+Turkey,Diyarbakir Wall Rd 9,Diyarbakir,Southeastern Anatolia,21000,Mahsun Kirmizigul,Male,1969-03-26
+Turkey,Eskisehir Porsuk 2,Eskisehir,Central Anatolia,26000,Cuneyt Arkin,Male,1937-09-07
+Turkey,Kayseri Castle 11,Kayseri,Central Anatolia,38000,Abdullah Gul,Male,1950-10-29
+Turkey,Urfa Balikligol 6,Sanliurfa,Southeastern Anatolia,63000,Ibrahim Tatlises,Male,1952-01-01
+United Kingdom,Oxford Street 10,London,England,W1D 1BS,Adele,Female,1988-05-05
+United Kingdom,Princes Street 25,Edinburgh,Scotland,EH2 2ER,Sean Connery,Male,1930-08-25
+United Kingdom,Deansgate 5,Manchester,England,M3 2QG,Liam Gallagher,Male,1972-09-21
+United Kingdom,Albert Dock 22,Liverpool,England,L3 4AA,Paul McCartney,Male,1942-06-18
+United Kingdom,New Street 15,Birmingham,England,B2 4ND,Ozzy Osbourne,Male,1948-12-03
+United Kingdom,Buchanan Street 8,Glasgow,Scotland,G1 3LB,Gerard Butler,Male,1969-11-13
+United Kingdom,St Mary Street 3,Cardiff,Wales,CF10 1DW,Gareth Bale,Male,1989-07-16
+United Kingdom,Royal Avenue 12,Belfast,Northern Ireland,BT1 1DD,Liam Neeson,Male,1952-06-07
+United Kingdom,The Headrow 7,Leeds,England,LS1 8EQ,Mel B,Female,1975-05-29
+United Kingdom,Park Street 4,Bristol,England,BS1 5JA,Banksy,Male,1974-07-28
+United Kingdom,Northumberland St 20,Newcastle,England,NE1 7DE,Cheryl,Female,1983-06-30
+United Kingdom,High Street 9,Oxford,England,OX1 4BG,Stephen Hawking,Male,1942-01-08
+United Kingdom,King's Parade 2,Cambridge,England,CB2 1SJ,Isaac Newton,Male,1643-01-04
+United Kingdom,Western Road 11,Brighton,England,BN1 2EB,Fatboy Slim,Male,1963-07-31
+United Kingdom,Fargate 6,Sheffield,England,S1 2HE,Sean Bean,Male,1959-04-17
